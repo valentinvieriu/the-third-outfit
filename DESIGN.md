@@ -23,14 +23,14 @@ An editorial menswear catalogue.
 
 ## Pages
 
-| Section    | Route                                                                          | Purpose                                                                                                                         |
-| ---------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Home       | `/`                                                                            | The name, what a capsule is, why, the principles, four strategy ideas, the method, the app, first questions: each with a figure |
-| Learn      | `/learn/` and 18 pages in four groups: Start here, Strategy, Method, Reference | The guide; the first three groups are read in order                                                                             |
-| Research   | `/research/`, `/research/inspiration`, `/research/sources`, `/research/apps/`  | The library that feeds Learn; `apps/` compares other wardrobe apps screen by screen                                             |
-| Principles | `/principles`                                                                  | Eight "X over Y" values, each shown on the example and linked to Learn                                                          |
-| Canvas     | `/canvas/`                                                                     | The app and how to use it                                                                                                       |
-| Project    | `/project/`                                                                    | Run your own copy; not in the menu                                                                                              |
+| Section    | Route                                                                          | Purpose                                                                                                                              |
+| ---------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Home       | `/`                                                                            | The name, what a capsule is, why, the nine principles, four strategy ideas, the method, the app, first questions: each with a figure |
+| Learn      | `/learn/` and 18 pages in four groups: Start here, Strategy, Method, Reference | The guide; the first three groups are read in order                                                                                  |
+| Research   | `/research/`, `/research/inspiration`, `/research/sources`, `/research/apps/`  | The library that feeds Learn; `apps/` compares other wardrobe apps screen by screen                                                  |
+| Principles | `/principles`                                                                  | Nine "X over Y" values in the order a capsule is judged (choose, combine, review), each shown on the example and linked to Learn     |
+| Canvas     | `/canvas/`                                                                     | The app and how to use it                                                                                                            |
+| Project    | `/project/`                                                                    | Run your own copy; not in the menu                                                                                                   |
 
 ## The app
 

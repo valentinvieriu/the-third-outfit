@@ -88,7 +88,7 @@ The [principles](../principles.md) say a capsule is judged three times. The ques
 
 <CapsuleSheet variant="strip" only="burgundy-shirt" label="Three on paper" note="With grey, all dark, off duty. Worn in none." caption="The honest counter-case. The shirt passes the test and stays on the hanger, so the home page shows it straight after the question." />
 
-Four of the eight principles sit inside the question: the set over the piece, versatility over novelty, a named gap over an impulse, and your judgement over the algorithm’s. Wearing over owning comes in only through the Burgundy shirt. Fit and quality are not in it at all.
+Five of the nine principles sit inside the question: the set over the piece, the outfit over the count, versatility over novelty, a named gap over an impulse, and your judgement over the algorithm’s. Wearing over owning comes in only through the Burgundy shirt. Fit and quality are not in it at all.
 
 ## Where it does not stretch
 

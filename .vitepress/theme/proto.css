@@ -532,9 +532,10 @@ body {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+/* Nine values: three rows of three, one row for each moment. */
 @media (min-width: 960px) {
   .vp-doc .home-values > ol {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -841,7 +842,7 @@ body {
 }
 
 /* ---------- 8. Manifesto: a centered declaration ---------- */
-/* manifesto.md sets `aside: false` (no headings to outline) and
+/* principles.md sets `aside: false` (its headings are group labels) and
    `pageClass: manifesto-page`. Text, divider and "last updated" share one
    centered column. */
 .manifesto-page .VPDoc .content-container {
@@ -852,6 +853,29 @@ body {
   font-size: 1.1em;
   line-height: 1.6;
   color: var(--ds-ink-2);
+}
+/* The values sit in groups, one for each moment, under a small tracked
+   label (an h2). The numbers run on from one group to the next. */
+.manifesto-page .vp-doc {
+  counter-reset: value-counter;
+}
+.manifesto-page .manifesto-values {
+  counter-reset: none;
+}
+.manifesto-page .vp-doc h2 {
+  margin: var(--ds-space-12) 0 0;
+  padding: 0;
+  border: 0;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: var(--ds-tracking-label);
+  text-transform: uppercase;
+  color: var(--vp-c-brand-1);
+}
+.manifesto-page .vp-doc h2 + .manifesto-values {
+  margin-top: var(--ds-space-3);
 }
 .manifesto-values {
   margin: var(--ds-space-12) 0 var(--ds-space-8);

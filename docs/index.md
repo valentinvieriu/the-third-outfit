@@ -73,20 +73,21 @@ Most wardrobes are not too small. They are too loose: pieces bought one at a tim
 
 The principles {.eyebrow}
 
-## Eight choices behind every good capsule
+## Nine choices behind every good capsule
 
-Each is a choice between two good things. When they pull apart, take the one on the left.
+Three for choosing a piece, three for combining, two for the review, and one for every moment. Each is a choice between two good things. When they pull apart, take the one on the left.
 
 ::: home-values
 
 1. ![Navy oxford shirt](/everyday/navy-oxford.webp) ![Beige camp-collar shirt](/everyday/beige-camp-shirt.webp) ![Black shirt](/everyday/black-shirt.webp) **Your life** _over the list_ A shirt for the office, one for the weekend, one for an evening out: the week you live, not someone else’s ten essentials.
-2. ![Grey T-shirt](/everyday/grey-tshirt.webp) ![Navy bomber jacket](/everyday/navy-bomber.webp) ![Beige chinos](/everyday/beige-chinos.webp) **The set** _over the piece_ Three pieces chosen to be worn together. A fine piece that goes with nothing else is still a cost.
-3. ![White shirt](/everyday/white-shirt.webp) ![Black trousers](/everyday/black-trousers.webp) **Fit** _over trend_ The plainest pieces in the capsule. A plain piece that fits beats a fashionable one that does not.
-4. ![Grey trousers](/everyday/grey-trousers.webp) ![Black loafers](/everyday/black-loafers.webp) **Quality** _over quantity_ Wool flannel and polished leather. Each piece is worn often, so it has to last.
-5. ![White sneakers](/everyday/white-sneakers.webp) **Versatility** _over novelty_ One pair of shoes, in three of the five outfits. A piece earns its place by the outfits it makes.
-6. ![Burgundy shirt](/everyday/burgundy-shirt.webp) **Wearing** _over owning_ The Burgundy shirt is liked, owned, and in no outfit. The test of a capsule is how much of it you wore.
-7. ![Brown loafers](/everyday/brown-loafers.webp) **A named gap** _over an impulse_ The Brown loafers are the one piece still to get, with three outfits already named. Buy last, and only what you can name.
-8. ![Light jeans](/everyday/light-jeans.webp) ![Grey wool coat](/everyday/grey-coat.webp) **Your judgement** _over the algorithm’s_ Two good pieces, left out of this capsule by choice. AI may ask questions. You decide.
+2. ![White shirt](/everyday/white-shirt.webp) ![Black trousers](/everyday/black-trousers.webp) **Fit** _over trend_ The plainest pieces in the capsule. A plain piece that fits beats a fashionable one that does not.
+3. ![Grey trousers](/everyday/grey-trousers.webp) ![Black loafers](/everyday/black-loafers.webp) **Quality** _over quantity_ Wool flannel and polished leather. Each piece is worn often, so it has to last.
+4. ![Grey T-shirt](/everyday/grey-tshirt.webp) ![Navy bomber jacket](/everyday/navy-bomber.webp) ![Beige chinos](/everyday/beige-chinos.webp) **The set** _over the piece_ Three pieces chosen to be worn together. A fine piece that goes with nothing else is still a cost.
+5. ![Grey T-shirt](/everyday/grey-tshirt.webp) ![Black trousers](/everyday/black-trousers.webp) ![Black loafers](/everyday/black-loafers.webp) **The outfit** _over the count_ One of the thirty-six combinations, and not one you would wear. A count is a ceiling. An outfit has a name.
+6. ![White sneakers](/everyday/white-sneakers.webp) **Versatility** _over novelty_ One pair of shoes, in three of the five outfits. A piece earns its place by the outfits it makes.
+7. ![Burgundy shirt](/everyday/burgundy-shirt.webp) **Wearing** _over owning_ The Burgundy shirt is liked, owned, and in no outfit. The test of a capsule is how much of it you wore.
+8. ![Brown loafers](/everyday/brown-loafers.webp) **A named gap** _over an impulse_ The Brown loafers are the one piece still to get, with three outfits already named. Buy last, and only what you can name.
+9. ![Light jeans](/everyday/light-jeans.webp) ![Grey wool coat](/everyday/grey-coat.webp) **Your judgement** _over the algorithm’s_ Two good pieces, left out of this capsule by choice. AI may ask questions. You decide.
 
 :::
 

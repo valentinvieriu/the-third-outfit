@@ -17,7 +17,7 @@ The Third Outfit is a VitePress site with one app, the **Canvas**: your wardrobe
   3. **Method**: [Building a Capsule](docs/learn/building-a-capsule.md), [Outfits](docs/learn/outfits.md), [Buying Well](docs/learn/buying.md), [Maintenance](docs/learn/maintenance.md).
   4. **Reference**: [Rules of Thumb](docs/learn/rules-of-thumb.md), [Common Mistakes](docs/learn/mistakes.md), [Other Capsules](docs/learn/other-capsules.md), [Questions People Ask](docs/learn/questions.md), [Glossary](docs/learn/glossary.md).
 - **Research** (`docs/research/`): the library behind the guide. [Inspiration](docs/research/inspiration.md) and [Sources](docs/research/sources.md) collect links and notes that become Learn pages.
-- [Principles](docs/principles.md): eight values, each shown on the example and linked to the guide.
+- [Principles](docs/principles.md): nine values in the order a capsule is judged, each shown on the example and linked to the guide.
 - **Canvas** (`docs/canvas/`): the app and how to use it.
 - [Project](docs/project/index.md): run your own copy.
 
