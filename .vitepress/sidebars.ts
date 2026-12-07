@@ -53,6 +53,16 @@ export const research: Sidebar = [
       { text: "Research Library", link: "/research/" },
       { text: "Inspiration", link: "/research/inspiration" },
       { text: "Sources", link: "/research/sources" },
+      {
+        text: "Automated Capsules and Fashion Compatibility",
+        link: "/research/fashion-compatibility",
+      },
+      { text: "Fashion Datasets", link: "/research/fashion-datasets" },
+      { text: "Imagined Capsules", link: "/research/imagined-capsules" },
+      {
+        text: "Drawn Pieces and Learned Taste",
+        link: "/research/drawn-pieces-and-taste",
+      },
       { text: "The Name", link: "/research/naming" },
     ],
   },
