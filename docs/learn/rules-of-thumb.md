@@ -13,15 +13,15 @@ Most of these are folk rules: nobody knows who said them first, and versions dif
 
 ## Every top with every bottom
 
-**What it says.** Each top should go with each bottom. Make a grid of tops by bottoms and check every pair.
+**What it says.** Try every top with every bottom. Make a grid and check each pair; not every cell needs to work.
 
 **Why it helps.** One bad pair is easy to see in a grid and easy to miss in your head.
 
-**On the example.** 6 tops by 3 bottoms is 18 pairs. Five are named outfits; the rest are pairs you could wear but have not named. See [Every top with every bottom](./palette.md#every-top-with-every-bottom).
+**On the example.** 6 tops by 3 bottoms is 18 pairs. Five appear in saved outfits; the rest still need judgement. See [Every top with every bottom](./palette.md#every-top-with-every-bottom).
 
 <CapsuleFigure kind="matrix" caption="The rule as a picture: every cell is one top with one bottom." />
 
-**When it fails.** The ends of the formality scale rarely meet: the Grey T-shirt with the Black trousers and Black loafers is a pair that exists on the grid and that you would probably not wear.
+**When it fails.** A grid cannot decide what feels right. The Grey T-shirt with the Black trousers and Black loafers is one combination you might enjoy or prefer to skip, depending on your style.
 
 ## Two tops to a bottom
 
@@ -61,15 +61,15 @@ Most of these are folk rules: nobody knows who said them first, and versions dif
 
 ## The three-outfit test
 
-**What it says.** Before a piece joins a capsule, name three outfits it makes with pieces you already own. Stylists have passed it on since at least 2020, and no first author is known ([The three-outfit rule](../research/sources.md#the-three-outfit-rule)).
+**What it says.** Try naming three outfits a piece makes with clothes you already own. Stylists have passed it on since at least 2020, and no first author is known ([The three-outfit rule](../research/sources.md#the-three-outfit-rule)).
 
 **Why it helps.** It turns “I like it” into a check you can run.
 
-**On the example.** The Burgundy shirt passes on paper: with the Grey trousers and Black loafers, with the Black trousers and Black loafers, and with the Beige chinos and White sneakers. It is still in no outfit. See [The three-outfit test](./outfits.md#the-three-outfit-test).
+**On the example.** The Burgundy shirt has three ideas on paper: with the Grey trousers and Black loafers, with the Black trousers and Black loafers, and with the Beige chinos and White sneakers. It is still in no outfit. See [The three-outfit test](./outfits.md#the-three-outfit-test).
 
 <CapsuleFigure kind="looks" looks="One: burgundy-shirt grey-trousers black-loafers; Two: burgundy-shirt black-trousers black-loafers; Three: burgundy-shirt beige-chinos white-sneakers" caption="The Burgundy shirt’s three outfits, all from pieces already in the capsule." />
 
-**When it fails.** Three outfits on paper are not three outfits worn. The test cannot tell you whether the shirt suits the season; the Burgundy shirt is tagged Fall and Winter.
+**When it fails.** Three outfits on paper are not three outfits worn. The Burgundy shirt may be too warm in spring. Conversely, a piece covering a specific gap can be worth keeping even if it makes only one outfit.
 
 ## Thirty wears
 
@@ -87,7 +87,7 @@ Most of these are folk rules: nobody knows who said them first, and versions dif
 
 **Why it helps.** It shows that a dearer piece worn often can cost less per wear than a cheap one worn rarely. For an illustration with round numbers: a price of 100 worn 50 times is 2 a wear; the same price worn 5 times is 20 a wear. See [Cost per wear](../research/sources.md#cost-per-wear).
 
-**On the example.** The White sneakers are in three of five outfits, so each wear is easy to count. The Burgundy shirt, in none, has no wears to divide by.
+**On the example.** The White sneakers are in three of five outfits, so each wear is easy to count. The Burgundy shirt, in no saved outfit, needs a wear record before you can calculate its cost per wear.
 
 **When it fails.** The divisor is a guess made when buying. A piece you never wear has no finite cost per wear. See [Cost per wear](./buying.md#cost-per-wear).
 
@@ -117,7 +117,7 @@ Most of these are folk rules: nobody knows who said them first, and versions dif
 
 **Why it helps.** It records wear without writing anything down.
 
-**On the example.** The Burgundy shirt would stay backwards all spring. See [Notice what you wear](./maintenance.md#notice-what-you-wear).
+**On the example.** If the Burgundy shirt remains unworn all spring, its hanger would stay backwards. See [Notice what you wear](./maintenance.md#notice-what-you-wear).
 
 **When it fails.** It cannot track folded items, shoes or accessories. A winter piece such as the Grey wool coat also looks unworn in spring, for a good reason.
 
@@ -154,3 +154,7 @@ Most of these are folk rules: nobody knows who said them first, and versions dif
 <CapsuleFigure kind="tally" caption="What can be counted: the outfits each piece is in." />
 
 **When it fails.** It fails as a fact. What has been measured is a different claim: WRAP’s 2022 UK survey found about a quarter of wardrobe items unworn in the past year. See [Unworn clothes](../research/sources.md#unworn-clothes).
+
+## On the Canvas
+
+Try these rules against your saved outfits. **Palette**, **Possible combinations** and the outfit gallery help you see patterns, but the Canvas does not enforce a rule or rate a piece.

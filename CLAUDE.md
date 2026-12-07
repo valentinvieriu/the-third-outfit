@@ -1,6 +1,6 @@
 # The Third Outfit: instructions for coding agents
 
-The Third Outfit is a VitePress 2 site about capsule wardrobes, in two parts: the **documentation** (Learn, plus a Research library that brings sources, links and inspiration under one roof and feeds Learn later) and the **tools**, today one app, the **Canvas**: a board for building a capsule, with bring-your-own-model AI that challenges it. The site is named after the three-outfit test (before a piece joins, name three outfits it makes); `docs/research/naming.md` records the choice. It was called Capsule Planner, and the board the Capsule Canvas, until December 2026: use neither name in new text. A private project; `DESIGN.md` is the short brief. The owner's `~/Projects/wellenplan` is the reference for structure and conventions. `AGENTS.md` is a symlink to this file.
+The Third Outfit is a VitePress 2 site about capsule wardrobes, in two parts: the **documentation** (Learn, plus a Research library that brings sources, links and inspiration under one roof and feeds Learn later) and the **tools**, today one app, the **Canvas**: a board for building a capsule, with bring-your-own-model AI that challenges it. The site is named after the three-outfit test (before a piece joins, try to name three outfits it makes; a question, not a requirement); `docs/research/naming.md` records the choice. It was called Capsule Planner, and the board the Capsule Canvas, until December 2026: use neither name in new text. A private project; `DESIGN.md` is the short brief. The owner's `~/Projects/wellenplan` is the reference for structure and conventions. `AGENTS.md` is a symlink to this file.
 
 ## Stack
 
@@ -12,7 +12,7 @@ The Third Outfit is a VitePress 2 site about capsule wardrobes, in two parts: th
 
 ```text
 docs/                  content (srcDir); only files here are published
-  index.md             home: the name, what a capsule is, why, principles, strategy, method, questions, each with a figure
+  index.md             home: the capsule idea, benefits, the name, featured principles, strategy, method, the app and questions
   learn/               the guide in four groups: Start here, Strategy, Method, Reference (index.md is the map)
   research/            the library: sources, inspiration links, notes (feeds learn/)
   canvas/              the app page (index.md) and its manual (using.md)
@@ -35,6 +35,8 @@ Each part has a README: `.vitepress/theme/tools/capsule-canvas/README.md` and `a
 
 - One running example everywhere, the "Everyday capsule" (Spring 2027), defined in `core/example.ts` and shown in full on `docs/learn/the-everyday-capsule.md`; pages that mention it use the same names. It is unfinished on purpose (the Burgundy shirt is in no outfit, the Brown loafers are still to get): the guide works through those open questions, so do not "fix" them.
 - The example's bundled images live in `docs/public/everyday/` and are shared by the Canvas and the guide's figures. Figures are drawn from the example, never typed by hand: `<CapsuleSheet>` (`components/capsule-sheet.vue`: the capsule, its outfits, or a strip of pieces) and `<CapsuleFigure kind="…">` (`components/capsule-figure.vue`: levels, palette, values, contrast, matrix, ladder, tally, sum, anatomy, fit, looks). Both are registered globally. `DESIGN.md` lists them.
+- A capsule can be discovered from the wardrobe or imagined for a purpose, then built from owned and wishlist pieces. Deliberately simplifying towards fewer, better pieces is a valid goal, not a requirement.
+- Distinguish possible combinations, compatible pieces, occasion, personal preference and actual wear. Saved outfits are plans, not a wear history. The three-outfit test is a question, with room for pieces that meet a specific need.
 - Learn teaches the ideas in the Canvas's own words, and every Learn page ends with "On the Canvas". When an app label, count or gap text changes, change the pages that quote it.
 - Learn links to sources through `docs/research/sources.md` anchors, not straight to the web.
 - A heading that starts with a digit gets an anchor with a leading underscore: `## 1. Audit your wardrobe` is `#_1-audit-your-wardrobe`.
@@ -47,7 +49,7 @@ Each part has a README: `.vitepress/theme/tools/capsule-canvas/README.md` and `a
 
 ## The Canvas
 
-- The flow is **Wardrobe → Capsules → Outfits** (iteration 1; a Plan section for a week or a trip comes next). The wardrobe is every piece (owned, wishlist, or retired); a capsule is a curated selection of wardrobe pieces; an outfit fills roles (top, bottom, outerwear, shoes, bag, belt, accessories) with pieces, and may belong to one capsule.
+- The flow is **Wardrobe → Capsules → Outfits** (iteration 1; a Plan section for a week or a trip comes next). The wardrobe is every piece (owned, wishlist, or retired); a capsule is a selection of wardrobe pieces (one, several overlapping capsules, or pieces outside all capsules); an outfit fills roles (top, bottom, outerwear, shoes, bag, belt, accessories) with pieces, and may belong to one capsule.
 - The taxonomy (`core/taxonomy.ts`: 8 categories with subcategories, colours, seasons, occasions, outfit roles) and the key-only outfit draft are adapted from Sardrobe (MIT, https://github.com/omarkawach/sardrobe); keep the credit in `NOTICE` and `docs/research/sources.md`.
 - Code reports gaps (a capsule with no top, bottom, or shoes; a piece in no outfit; an outfit using a piece outside its capsule; a piece still to get); never a tick or a score. Counts are plain facts (pieces, outfits, possible combinations).
 - Data lives in the browser: the board in `localStorage` (`capsule-planner:board`), uploaded photos in IndexedDB (resized, no background removal), both in exported JSON files (photos optional). `.the-third-outfit/` is git-ignored for local personal data; never copy it into fixtures or docs. The storage keys and the IndexedDB name keep the old `capsule-planner` prefix on purpose, so a saved board survives the rename: do not change them without a migration. The code folder is still `tools/capsule-canvas/`.

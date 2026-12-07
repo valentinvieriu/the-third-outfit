@@ -7,9 +7,9 @@ _Start here · 3 of 3_
 
 # The Everyday Capsule
 
-Every page of this guide uses one invented example, the **Everyday capsule** for **Spring 2027**. This page shows all of it, so later pages can point at a piece and you know which one they mean. It is also what you see when you press **Start demo** on the [Canvas](../canvas/index.md).
+Meet the fictional **Everyday capsule** for **Spring 2027**. It is built for office days, weekends and an evening out. Here are the same pieces and outfits you will encounter throughout the guide. It is also what you see when you press **Start demo** on the [Canvas](../canvas/index.md).
 
-The example is not finished, on purpose. A capsule that looks perfect teaches little. This one has open questions, and the guide works through each of them.
+It is a work in progress, not a model wardrobe to copy. There is one shirt in no saved outfit, one pair of shoes on the wishlist and a question about colder days.
 
 ## The brief
 
@@ -46,11 +46,11 @@ Each piece has a short description of its cloth and cut, because two pieces of o
 
 ## The palette
 
-Five neutrals carry the capsule, and one accent stands out.
+Five neutrals create a shared starting palette, with burgundy as the accent.
 
 <CapsuleFigure kind="palette" caption="Black is on four pieces, each other neutral on two, and burgundy on one." />
 
-[Colour and Palette](./palette.md) explains why these colours go together, and what to do if they are not yours.
+[Colour and Palette](./palette.md) helps you test how these colours go together, and what to do if they are not yours.
 
 ## The outfits
 
@@ -79,7 +79,7 @@ The Canvas shows four counts for a capsule. They are facts, not a score.
 | Outfits               | 5     | Outfits saved for the capsule                            |
 | Possible combinations | 36    | 6 tops × 3 bottoms × 2 pairs of shoes, over owned pieces |
 
-<CapsuleFigure kind="sum" caption="Thirty-six is a ceiling, not a promise: not every combination is an outfit you would wear." />
+<CapsuleFigure kind="sum" caption="36 possible basic combinations, not necessarily 36 outfits you would wear." />
 
 [How Many Pieces](./how-many-pieces.md#the-arithmetic) explains the arithmetic, and why 36 combinations are not 36 outfits.
 
@@ -101,7 +101,7 @@ The Canvas reports two gaps for this capsule, in these words:
 - “Burgundy shirt is in Everyday capsule but in none of its outfits.”
 - “Brown loafers is still to get.”
 
-Code can see those two. A person can see more. These are the questions the guide follows:
+The Canvas reports those two facts. You can also ask questions about the outfits, occasions and weather:
 
 | Open question                                                                                     | Worked in                                              |
 | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |

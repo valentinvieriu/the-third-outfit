@@ -9,7 +9,7 @@ pageClass: research-study-page
 
 _Checked 5 December 2026 · Part of [Wardrobe apps compared](./index.md)_
 
-Some apps start before the wardrobe. They try to work out which colours and cuts suit you, then build everything else on that answer. None of this is on the Canvas today. This page records how these tools work, so we can decide what, if anything, a supporting tool of ours should do. The ideas behind them are taught in [Colours That Suit You](../../learn/your-colours.md) and [Fit, Fabric, and Quality](../../learn/fit-and-fabric.md).
+Some apps help you explore which colours or clothing shapes you might like before you start building outfits. Their methods range from a quiz to a photo to a calculator. These are suggestions to try, not a verdict on what you can wear. None of this is on the Canvas today. This page records how these tools work, so we can decide what, if anything, a supporting tool of ours should do. The ideas behind them are taught in [Colours That Suit You](../../learn/your-colours.md) and [Fit, Fabric, and Quality](../../learn/fit-and-fabric.md).
 
 <nav class="research-index" aria-label="Supporting tools">
   <a href="#colour-analysis"><strong>Colour analysis</strong><small>A quiz, a selfie, a virtual drape</small></a>

@@ -1,27 +1,29 @@
 ---
 layout: doc
 title: Principles
-description: Nine principles for building and keeping a capsule wardrobe, in the order a capsule is judged, each shown on the Everyday capsule and linked to the guide page that teaches it.
+description: Nine choices that help you build a capsule you enjoy wearing, without turning your wardrobe into a numbers game.
 aside: false
 pageClass: manifesto-page
 ---
 
-_Working principles for capsule wardrobes, open to challenge_
-
 # Principles
 
 :::: manifesto-preamble
-A capsule is judged three times: when you choose a piece, when you put an outfit together, and when you decide what to keep next season. A piece bought for the first moment alone fails the other two.
+
+A good capsule makes getting dressed easier. Use it to make more of the clothes you own, or to work towards fewer, better-chosen pieces and fewer daily decisions. The right balance is yours.
+
+These nine principles help you make decisions at three moments:
 
 ::: timeline
 
-1. **Choose** At the wardrobe or in the shop, before the piece joins the capsule.
-2. **Combine** Every morning, as an outfit with other pieces.
-3. **Review** At the end of the season, when you keep, repair, or let go, and name what is missing.
+1. **Choose** Decide what belongs in your capsule.
+2. **Combine** Turn the pieces into outfits you want to wear.
+3. **Review** Learn from wearing them and decide what changes.
 
 :::
 
-The principles follow that order: three for choosing, three for combining, two for the review, and one that holds at every moment. Each is a choice between two good things. When they pull apart, the guide takes the one on the left.
+Each principle expresses a preference between two things that matter. When they compete, favour the one on the left. Apply that preference to the purpose of your capsule, not to a fixed ideal of what a wardrobe should be.
+
 ::::
 
 ## Choose
@@ -31,37 +33,37 @@ The principles follow that order: three for choosing, three for combining, two f
 ::: manifesto-value
 **Your life** over _the list_
 
-A capsule answers the week you live. A list of ten essentials answers someone else’s week.
+Build around your actual week, weather and dress codes. Treat lists of essentials as inspiration, not as shopping lists.
 
-_In practice:_ count your days by occasion before you choose a piece. [Start from Your Life →](./learn/your-life.md#count-your-week)
+_In practice:_ List the occasions you dress for and start with the most frequent. [Start from Your Life →](./learn/your-life.md)
 
-_In the example:_ the Everyday capsule has no suit, because nothing in its week asks for one.
+_In the example:_ The Everyday capsule covers office days, weekends and evenings out. Its brief does not call for a suit.
 
-<CapsuleFigure kind="looks" looks="Office: navy-oxford grey-trousers white-sneakers; Meeting: white-shirt grey-trousers black-loafers black-watch; Weekend: beige-camp-shirt beige-chinos white-sneakers; Evening: black-shirt black-trousers black-loafers black-watch" caption="One outfit for each occasion in the week, and nothing for an occasion the week does not have." />
+<CapsuleSheet variant="outfits" only="office-day,weekend,evening" caption="Different occasions call for different outfits. These three come from the same capsule." />
 :::
 
 ::: manifesto-value
 **Fit** over _trend_
 
-A plain shirt that fits you looks better than a fashionable one that does not. Trends pass, and your shoulders stay where they are.
+Choose clothes that fit your body and feel comfortable before following a trend. A good fit matters more than a fashionable label.
 
-_In practice:_ buy for the parts a tailor cannot change, and alter the rest. [Fit, Fabric, and Quality →](./learn/fit-and-fabric.md#fit-points)
+_In practice:_ Sit, walk and move in the clothes. Check whether a simple alteration would help. [Fit, Fabric, and Quality →](./learn/fit-and-fabric.md#fit-points)
 
-_In the example:_ the White shirt is the plainest piece in the capsule and carries its smartest outfit.
+_In the example:_ Check the collar, shoulders and sleeves of the White shirt and the waist and rise of the Grey trousers.
 
-<CapsuleFigure kind="fit" caption="Nine places to check. The shoulders (2) and the rise (7) are the ones a tailor cannot change." />
+<CapsuleFigure kind="fit" caption="Look at the collar, shoulders, sleeves, waist and rise as well as the overall silhouette. Some alterations are much easier than others." />
 :::
 
 ::: manifesto-value
 **Quality** over _quantity_
 
-In a small wardrobe each piece is worn often, so it has to last, and it has to be looked after.
+Choose fewer, better pieces where possible. Give particular attention to the clothes you expect to wear most: their fabric, construction, comfort and durability. Quality is not the same as price.
 
-_In practice:_ judge the cloth and the seams in your hand, not the label. [Fit, Fabric, and Quality →](./learn/fit-and-fabric.md#judging-quality)
+_In practice:_ Check how a piece is made and how you will care for it before spending money. [Judging quality →](./learn/fit-and-fabric.md#judging-quality)
 
-_In the example:_ in one week the Grey trousers are worn three times.
+_In the example:_ The Grey trousers and Beige chinos each appear in two saved outfits. Check the fabric, seams and shape of these pieces, which are intended to serve several outfits.
 
-<CapsuleSheet variant="strip" only="navy-oxford,beige-camp-shirt,grey-trousers,beige-chinos,black-loafers" label="In the hand" note="Oxford cloth, linen, flannel, twill, leather" caption="Quality is something you feel: the weight of the cloth, a flat seam, a firm button." />
+<CapsuleSheet variant="strip" only="navy-oxford,beige-camp-shirt,grey-trousers,beige-chinos,black-loafers" caption="Oxford cloth, linen, flannel, twill and leather have different textures, care needs and uses. A photo cannot tell you how well a garment is made." />
 :::
 
 ::::
@@ -73,37 +75,37 @@ _In the example:_ in one week the Grey trousers are worn three times.
 ::: manifesto-value
 **The set** over _the piece_
 
-A capsule is chosen as a set. A fine piece that goes with nothing else is still a cost.
+Choose pieces for how they work together, not just how much you like them on their own. A piece that does not belong in this capsule can still belong in your wardrobe.
 
-_In practice:_ lay every top against every bottom and mark each pair yes, maybe, or no. A no is useful. [Colour and Palette →](./learn/palette.md#every-top-with-every-bottom)
+_In practice:_ Try a piece against the rest of the capsule. Consider colour, fabric, formality and purpose. [Colour and Palette →](./learn/palette.md#every-top-with-every-bottom)
 
-_In the example:_ six tops and three bottoms make eighteen pairs to try. Five are named outfits, and the Navy oxford shirt with the Black trousers is still debatable.
+_In the example:_ Pair each of the six tops with each of the three bottoms. Look for combinations worth turning into outfits.
 
-<CapsuleFigure kind="palette" caption="Thirteen pieces in six colours: five neutrals and one accent. A shared palette is where a set starts." />
+<CapsuleFigure kind="matrix" caption="Try every top with every bottom. Some pairs are obvious; others are worth questioning. Not every square needs a yes." />
 :::
 
 ::: manifesto-value
 **The outfit** over _the count_
 
-A count says what could be worn. A named outfit says what you would wear. The count is a ceiling, and a higher one is not a better capsule.
+Judge a capsule by the outfits you want to wear, not the number it could produce. A mathematical combination is a possibility, not a recommendation.
 
-_In practice:_ read the count, then name the outfits you would wear and the pairs you would not. [How Many Pieces →](./learn/how-many-pieces.md#combinations-are-not-outfits)
+_In practice:_ Build and name outfits for real occasions. Stop counting when you have enough that work. [Combinations are not outfits →](./learn/how-many-pieces.md#combinations-are-not-outfits)
 
-_In the example:_ thirty-six combinations are possible. Five have a name, and the guide names three it would not wear.
+_In the example:_ Thirty-six possible combinations are the ceiling; five outfits have been saved. Try the others rather than assuming they work.
 
-<CapsuleFigure kind="sum" caption="Thirty-six on paper. Five have a name so far." />
+<CapsuleFigure kind="sum" caption="36 possible combinations of owned tops, bottoms and shoes. The example has five saved outfits; the count does not tell you whether the others work." />
 :::
 
 ::: manifesto-value
 **Versatility** over _novelty_
 
-A piece does not have to go with everything. It earns its place with three outfits you can name. A striking piece that makes none waits in the wardrobe.
+Prefer pieces that serve several outfits to ones that offer only a new look. Make room for distinctive pieces and clothes that serve a specific need.
 
-_In practice:_ before a piece joins, name three outfits it makes with what is already there. Two come easily, and the third is the test. [Outfits →](./learn/outfits.md#the-three-outfit-test)
+_In practice:_ Look beyond the first outfit. Try to name three outfits, or identify the particular purpose the piece serves. [The three-outfit test →](./learn/outfits.md#the-three-outfit-test)
 
-_In the example:_ the White sneakers are in three of the five outfits, and the Burgundy shirt is in none.
+_In the example:_ The White sneakers work in the Office day, Weekend and Cool day outfits.
 
-<CapsuleSheet variant="outfits" only="office-day,weekend,cool-day" caption="One pair of shoes, three outfits." />
+<CapsuleSheet variant="outfits" only="office-day,weekend,cool-day" caption="The White sneakers are shared by three outfits. That makes them useful, but also means a wet day or worn-out pair could leave a gap." />
 :::
 
 ::::
@@ -115,25 +117,25 @@ _In the example:_ the White sneakers are in three of the five outfits, and the B
 ::: manifesto-value
 **Wearing** over _owning_
 
-The test of a capsule is how much of it you wore. A wardrobe that is full and unworn has not worked, however good its pieces.
+Give priority to clothes you enjoy wearing. Learn from the pieces you reach for and the ones you avoid. If you want to own less, let that experience guide what you keep and replace. Keep clothes for rare occasions or sentimental reasons outside your everyday capsule if they matter to you.
 
-_In practice:_ at the seasonal review, look first at what you did not wear. [Maintenance →](./learn/maintenance.md#the-seasonal-review)
+_In practice:_ Review what you actually wore. Ask what got in the way of wearing the rest. [The seasonal review →](./learn/maintenance.md#the-seasonal-review)
 
-_In the example:_ the Burgundy shirt passes every test on paper. The review asks whether it left the hanger.
+_In the example:_ The Burgundy shirt has three outfit ideas but no saved outfit. Try it; a plan is not proof of wear.
 
-<CapsuleSheet variant="strip" only="burgundy-shirt" label="In no outfit" note="Owned, liked, and not worn this spring" />
+<CapsuleSheet variant="strip" only="burgundy-shirt" label="In no saved outfit" note="Three outfit ideas on paper" caption="The Burgundy shirt is tagged Fall and Winter. Try it before deciding whether it belongs in this spring capsule." />
 :::
 
 ::: manifesto-value
-**A named gap** over _an impulse_
+**A reason** over _an impulse_
 
-Buy last, and buy only for a gap you can name. A gap written down before you saw the piece is a need. A piece seen first is a want that is looking for a reason.
+Give a new piece a reason to join your wardrobe. Look for a gap it fills, variety it brings, a style you enjoy wearing or a worn-out piece it replaces. Buy for the life you want to dress for, not the thrill of buying alone.
 
-_In practice:_ write the piece, the gap and its three outfits on the wishlist, and wait before you buy. [Buying Well →](./learn/buying.md#the-wishlist)
+_In practice:_ Name what the piece adds, check what you already own and picture how you would wear it in one or more capsules. [The wishlist →](./learn/buying.md#the-wishlist)
 
-_In the example:_ one piece is still to get, the Brown loafers. Nothing in the capsule sits between the White sneakers and the Black loafers.
+_In the example:_ The Brown loafers would offer a level of formality between White sneakers and Black loafers. Three planned outfits help you judge whether that is worth buying for.
 
-<CapsuleFigure kind="looks" looks="Office: navy-oxford beige-chinos brown-loafers; Meeting: white-shirt grey-trousers brown-loafers; Weekend: beige-camp-shirt beige-chinos brown-loafers" caption="The wishlist entry for the Brown loafers: three outfits from pieces already owned." />
+<CapsuleFigure kind="looks" looks="Office: navy-oxford beige-chinos brown-loafers; Meeting: white-shirt grey-trousers brown-loafers; Weekend: beige-camp-shirt beige-chinos brown-loafers" caption="Three proposed outfits for the Brown loafers. They are still on the wishlist, not a decision to buy." />
 :::
 
 ::::
@@ -145,17 +147,19 @@ _In the example:_ one piece is still to get, the Brown loafers. Nothing in the c
 ::: manifesto-value
 **Your judgement** over _the algorithm’s_
 
-Code can count what is possible, and an AI can ask where your capsule has a gap or an overlap. Neither knows your life, and neither chooses for you.
+Use tools to think better, not to hand over your decisions. Code counts combinations and reports gaps. AI challenges your ideas or suggests pieces when asked. Only you decide what you want to wear.
 
-_In practice:_ ask to be challenged, then decide, one piece at a time. [Building a Capsule →](./learn/building-a-capsule.md#_7-ask-to-be-challenged)
+_In practice:_ Examine a suggestion and decide whether it makes sense for your life. Ask to be challenged, not told what to buy. [Ask to be challenged →](./learn/building-a-capsule.md#_7-ask-to-be-challenged)
 
-_In the example:_ the board lists two gaps and gives no score. Whether the capsule holds is your call.
+_In the example:_ The Canvas identifies the Burgundy shirt in no saved outfit and the Brown loafers still to get. Neither fact decides what belongs in the capsule.
 
-<CapsuleSheet variant="strip" only="burgundy-shirt,brown-loafers" label="Two gaps" note="The board names them and gives no score" caption="A shirt in no outfit and a pair of shoes still to get. What to do about each is for you to decide." />
+<CapsuleSheet variant="strip" only="burgundy-shirt,brown-loafers" label="Two gaps" note="One piece in no outfit, one still to get" caption="The Canvas reports these two facts. You decide what each means and what to do about it." />
 :::
 
 ::::
 
 :::: manifesto-closing
-We share these as an invitation, not as a rule.
+Enough outfits you like, for the life you actually live.
+
+[Learn the method →](./learn/index.md) · [Try it on the Canvas →](./canvas/index.md)
 ::::

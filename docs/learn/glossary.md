@@ -15,7 +15,7 @@ Each term has one meaning in this guide. Where the Canvas shows the term as a la
 
 ### Accent
 
-One or two colours, on a few pieces, that stand out from the neutrals. The Burgundy shirt is the Everyday capsule’s accent. See [Accents](./palette.md#accents).
+A colour used to stand out from the other colours in an outfit or palette. The Burgundy shirt is the Everyday capsule’s accent. See [Accents](./palette.md#accents).
 
 ### Brief
 
@@ -23,7 +23,7 @@ Three or four sentences on a capsule’s occasions, dress code, weather and pale
 
 ### Capsule
 
-A small set of pieces chosen from the wardrobe for a season or a purpose. In the app it is a **Capsule**. See [In one sentence](./what-is-a-capsule.md#in-one-sentence).
+A selection of pieces chosen from the wardrobe for a season or a purpose. A wardrobe may have one or many overlapping capsules. In the app it is a **Capsule**. See [In one sentence](./what-is-a-capsule.md#in-one-sentence).
 
 ### Category
 
@@ -35,11 +35,11 @@ The AI’s first ask: **Challenge the capsule** raises up to three questions abo
 
 ### Combination
 
-One top with one bottom and one pair of shoes, counted from what you own. It is not an outfit. The app shows **Possible combinations**. See [Combinations are not outfits](./how-many-pieces.md#combinations-are-not-outfits).
+A basic possibility from owned pieces: a top and bottom (or a dress), combined with shoes when available. The count is not a judgement about whether you would wear it. The app shows **Possible combinations**. See [Combinations are not outfits](./how-many-pieces.md#combinations-are-not-outfits).
 
 ### Core piece
 
-A piece that goes with everything else in the capsule. Choose these first. See [Building a Capsule](./building-a-capsule.md).
+A piece with a central role in several outfits in your capsule. Choose these first. See [Building a Capsule](./building-a-capsule.md).
 
 ### Cost per wear
 
@@ -51,7 +51,7 @@ How smart or casual a piece is, on a scale from smart to casual. See [The formal
 
 ### Gap
 
-Something missing, or out of step, that the app can see: no top, bottom or shoes, a piece in no outfit, or a piece still to get. The app lists **Gaps**. See [Read the counts and the gaps](./building-a-capsule.md).
+An unmet need or a fact to investigate. The app detects some gaps, such as a missing role, a piece in no outfit, or a wishlist piece. Other gaps, such as an outfit for a cold day, are for you to notice. The app lists **Gaps**. See [Read the counts and the gaps](./building-a-capsule.md).
 
 ### Layer
 
@@ -71,7 +71,7 @@ A habit for keeping the capsule at its size: when a piece joins, another one lea
 
 ### Outfit
 
-A set of pieces worn together. In the app it is an **Outfit**. See [What an outfit is](./outfits.md#what-an-outfit-is).
+A set of pieces planned or worn together. In the app it is an **Outfit**. See [What an outfit is](./outfits.md#what-an-outfit-is).
 
 ### Palette
 
@@ -111,7 +111,7 @@ The last of the three outfits in the three-outfit test, and usually the hardest 
 
 ### Three-outfit test
 
-Before a piece joins, name three outfits it makes with pieces already there. See [The three-outfit test](./outfits.md#the-three-outfit-test).
+Before a piece joins, try to name three outfits it makes with clothes you already own, or identify the particular purpose it serves. It is a prompt, not a required minimum. See [The three-outfit test](./outfits.md#the-three-outfit-test).
 
 ### To get
 
@@ -127,4 +127,8 @@ Every piece you own, want or have retired. In the app it is the **Wardrobe**. Se
 
 ### Wishlist
 
-A short list of named gaps, each with the outfits it would make. The app has a **Wishlist** status. See [The wishlist](./buying.md#the-wishlist).
+A short list of pieces you might get, with the needs and outfits they would serve. The app has a **Wishlist** status. See [The wishlist](./buying.md#the-wishlist).
+
+## On the Canvas
+
+Open the [Canvas](../canvas/index.md) and choose **Start demo** to see these terms in context. For each button and field, see [Using the Canvas](../canvas/using.md).

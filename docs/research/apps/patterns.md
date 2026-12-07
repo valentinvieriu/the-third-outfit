@@ -9,7 +9,7 @@ pageClass: research-study-page
 
 _Checked 5 December 2026 · Part of [Wardrobe apps compared](./index.md)_
 
-Each section puts one kind of screen from every app next to each other, in the order a person meets them. Select a screen for a larger view; **Source** opens the page it came from. "Described, not shown" lists apps whose makers mention the feature without a screen we could collect.
+Compare how different apps help with the same task. Each section shows one kind of screen, from getting started to reviewing what you wear. Select a screen for a larger view; **Source** opens the page it came from. "Described, not shown" lists apps whose makers mention the feature without a screen we could collect.
 
 <nav class="research-index" aria-label="Patterns">
   <a href="#start"><strong>First run</strong><small>Before you own anything</small></a>

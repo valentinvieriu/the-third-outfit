@@ -13,7 +13,7 @@ The Everyday capsule is one capsule, for one season, in one kind of wardrobe. Th
 
 A piece can be in several capsules. Putting the Grey trousers in a second capsule does not copy them, move them, or take them out of the first. The wardrobe holds each piece once; a capsule is a selection from it.
 
-So a new capsule never means buying or discarding. It means choosing again from what the wardrobe already holds, for a different season or purpose. The three levels (wardrobe, capsule, outfit) are explained in [Wardrobe, capsule, outfit](./what-is-a-capsule.md#wardrobe-capsule-outfit).
+You can also choose all your pieces for one capsule if that makes sense to you, or leave pieces outside every capsule. The number of capsules is up to you. A new capsule does not require buying or discarding. It means choosing again from what the wardrobe already holds, for a different season or purpose. The three levels (wardrobe, capsule, outfit) are explained in [Wardrobe, capsule, outfit](./what-is-a-capsule.md#wardrobe-capsule-outfit).
 
 ## The next season
 
@@ -24,14 +24,14 @@ At the [seasonal review](./maintenance.md#the-seasonal-review), the wardrobe sta
 <CapsuleSheet variant="strip" only="burgundy-shirt,grey-coat" label="Come into their own" note="Both are tagged Fall and Winter. They were awkward in a spring capsule." />
 
 ::: info In the Everyday capsule
-The Burgundy shirt is in no outfit this spring, and the Grey wool coat sits outside the capsule. In an autumn capsule both belong: the shirt for Work, the coat for the cold Meeting day the capsule could not cover. The Navy oxford shirt, Grey trousers and Beige chinos are tagged for more than one season, so they stay. Nothing is retired.
+The Burgundy shirt is in no outfit this spring, and the Grey wool coat sits outside the capsule. In an autumn capsule both could have a clearer job: the shirt for Work, the coat for the cold Meeting day the capsule could not cover. The Navy oxford shirt, Grey trousers and Beige chinos are tagged for more than one season, so they stay. Nothing is retired.
 :::
 
-The autumn capsule still needs its own brief, palette and three-outfit test. Only the starting pool of pieces is different. See [Rotate with the season](./maintenance.md#rotate-with-the-season).
+For autumn, consider whether the purpose, colours and outfit ideas are still useful. Only the starting pool of pieces is different. See [Rotate with the season](./maintenance.md#rotate-with-the-season).
 
 ## A trip
 
-A trip is a capsule with a short life and a hard limit: what fits in the bag. Pack from the capsule, so every piece already goes with the others.
+A trip is a capsule with a short life and a hard limit: what fits in the bag. Pack from the capsule, using complete outfits as a checklist.
 
 Three days away from the Everyday capsule take nine pieces:
 
@@ -47,19 +47,19 @@ Numbers for packing are collected in [Packing by numbers](./rules-of-thumb.md#pa
 
 A capsule can answer one part of your life. A work capsule covers only the days at work: a narrower brief, a tighter formality range, fewer occasions to cover. The rest of the wardrobe goes in other capsules, or in none.
 
-A uniform is the smallest capsule: one [styling formula](./outfits.md#the-styling-formula) repeated with small variations. The variety comes from colour and cloth, not from the shape of the outfit. It suits people who want the least thinking each morning, and it fails for anyone who gets bored of the same outline.
+A uniform can be thought of as a very focused capsule: one [styling formula](./outfits.md#the-styling-formula) repeated with small variations. The variety comes from colour and cloth, not from the shape of the outfit. It suits people who want the least thinking each morning, and it fails for anyone who gets bored of the same outline.
 
-If work issues your clothes, they stay outside the capsule; see [What stays outside](./your-life.md#what-stays-outside).
+If work issues your clothes, you can leave them outside an everyday capsule or group them separately; see [What stays outside](./your-life.md#what-stays-outside).
 
 ## Wardrobes with dresses and skirts
 
 The ideas are the same; the pieces differ. A skirt is a bottom. A dress fills the top and the bottom at once, so it needs shoes and little else. The app has Dresses, Skirts and Bags as categories, and Heels, Flats and Sandals among the shoes.
 
-The app counts **Possible combinations** as (tops × bottoms + dresses) × pairs of shoes, over owned pieces. A dress adds one look per pair of shoes, rather than one per top and bottom.
+The app counts **Possible combinations** as (tops × bottoms + dresses) × pairs of shoes, over owned pieces, with skirts counted as bottoms. If there are no shoes, it still counts the clothing combinations and reports the missing shoes. A dress adds one look per pair of shoes, rather than one per top and bottom.
 
 As arithmetic only: with 5 tops, 3 bottoms, 2 dresses and 2 pairs of shoes, that is (5 × 3 + 2) × 2 = 34 combinations. The pairs of tops and bottoms give 15; the dresses add 2; the shoes double the total.
 
-[Palette](./palette.md#why-a-palette), [formality](./versatility.md#the-formality-scale), [fit](./fit-and-fabric.md#fit-comes-first) and [the three-outfit test](./outfits.md#the-three-outfit-test) apply unchanged. A dress needs three outfits like any other piece.
+[Palette](./palette.md#why-a-palette), [formality](./versatility.md#the-formality-scale), [fit](./fit-and-fabric.md#fit-comes-first) and [the three-outfit test](./outfits.md#the-three-outfit-test) apply unchanged. A dress may make several outfits with different layers or shoes, or it may earn its place for one particular occasion.
 
 ## Hot and cold climates
 

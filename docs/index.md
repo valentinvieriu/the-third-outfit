@@ -3,42 +3,30 @@ layout: home
 
 hero:
   name: The Third Outfit
-  text: 'Fewer pieces, <span class="hero-accent">more outfits.</span>'
-  tagline: 'What a capsule wardrobe is, why it works, and how to build yours: a guide in pictures, and a board to plan on. <span class="strapline">Timeless · Versatile · Effortless</span>'
+  text: 'Make more of <span class="hero-accent">your wardrobe.</span>'
+  tagline: 'Build outfits you enjoy, choose what belongs together, and shape a wardrobe that makes life easier. <span class="strapline">Timeless · Versatile · Effortless</span>'
   actions:
     - theme: brand
+      text: Learn the method
+      link: /learn/
+    - theme: alt
       text: Open the Canvas
       link: /canvas/
-    - theme: alt
-      text: Read the guide
-      link: /learn/
 ---
 
 :::: home-section
 
-The name {.eyebrow}
+The idea {.eyebrow}
 
-## You can picture two. What’s the third?
+## Think in outfits, not in clothes
 
-Before a piece joins your wardrobe, name three outfits it makes with what you already own. The first is easy to imagine. The second takes a little thought. The third tells you something about your wardrobe.
+You probably already have pieces you enjoy wearing. The trick is to choose a group that works together instead of treating each piece as a separate decision.
 
-<CapsuleFigure kind="looks" looks="One: navy-oxford beige-chinos brown-loafers; Two: white-shirt grey-trousers brown-loafers; The third?: brown-loafers" caption="The Brown loafers are still to get. Two outfits come at once. The third has to be looked for." />
+A capsule is that group: a selection of clothes, shoes and accessories chosen to work together for a season or a purpose. Your wardrobe can hold several capsules, or just one. Reuse the same piece across capsules and keep other pieces outside them.
 
-**Three is a question, never a score.** The Burgundy shirt makes three outfits on paper and is still in none. Naming the third outfit is where the thinking starts. [The three-outfit test →](./learn/outfits.md#the-three-outfit-test)
+<CapsuleFigure kind="levels" caption="The Everyday capsule for Spring 2027: choose fourteen pieces from a wardrobe of sixteen, then put together five outfits." />
 
-::::
-
-:::: home-section
-
-What a capsule is {.eyebrow}
-
-## A small set of clothes that all go together
-
-A capsule wardrobe is a small set of pieces, chosen for a season to be worn together. Almost everything in it goes with everything else. It is not your whole wardrobe. You choose the capsule from the wardrobe, and you build your outfits from the capsule.
-
-<CapsuleFigure kind="levels" title="One wardrobe, one capsule, five outfits" />
-
-**The point is not owning less. It is wearing more of what you own.** A piece that goes with nothing else is a cost, however good it is. [What a capsule is, and what it is not →](./learn/what-is-a-capsule.md)
+**The goal is enough outfits you like, for the life you actually live.** Use capsules to make more of the clothes you own, or to work towards fewer, better pieces and easier mornings. [What a capsule is →](./learn/what-is-a-capsule.md)
 
 ::::
 
@@ -46,52 +34,72 @@ A capsule wardrobe is a small set of pieces, chosen for a season to be worn toge
 
 :::: home-idea
 
-Why build one {.eyebrow}
+How it works {.eyebrow}
 
-## Thirteen pieces, thirty-six ways to get dressed
+## One piece, different outfits
 
-Most wardrobes are not too small. They are too loose: pieces bought one at a time, each fine alone, few that go together. A capsule turns that round. When every top goes with every bottom, a handful of pieces multiplies.
+The same White sneakers work with smart trousers for the office, with chinos at the weekend, and with a jacket on a cool day. Changing the pieces around them gives each outfit a different character.
 
-<CapsuleFigure kind="sum" title="How the pieces multiply" />
+<CapsuleSheet variant="outfits" only="office-day,weekend,cool-day" caption="Three outfits share one pair of shoes. You do not need a separate set of clothes for every occasion." />
+
+::::
+
+:::: home-idea
+
+## Possible does not mean wearable
+
+Six tops, three bottoms and two pairs of shoes give 36 possible combinations in the example. Some will work; others will not. Colour is only part of the picture: fit, fabric, formality and the weather matter too.
+
+<CapsuleFigure kind="sum" caption="36 combinations on paper. Five outfits have been saved so far. The rest are not yet judged." />
 
 ::::
 
 ::: home-pillars
 
-1. **Shorter mornings** You choose between outfits you already know work, not between forty hangers.
-2. **Everything gets worn** A piece earns its place by the outfits it makes. One that makes none is easy to spot.
-3. **You buy less, and better** You buy last, and only a gap you can name, with the outfits it would make.
-4. **An honest price** It costs an afternoon to set up, and more frequent laundry. The guide says so.
+1. **Less guesswork** Choose from outfits you have already put together.
+2. **More use from your clothes** See which pieces appear in several outfits and which you have yet to find an outfit for.
+3. **More deliberate buying** Find pieces that work with what you own, and invest in quality where it matters.
+4. **An honest price** Setting up a capsule takes time. A smaller wardrobe also means more frequent laundry and more care for the pieces you repeat.
 
 :::
 
-[Why build one, and what the evidence says →](./learn/why.md)
+[The benefits, evidence and trade-offs →](./learn/why.md)
 
 :::::
 
 :::: home-section
 
+The name {.eyebrow}
+
+## What is the third outfit?
+
+When you consider buying a piece, or want to find new ways to wear one you own, try to picture three outfits using clothes already in your wardrobe. The first is usually the reason you like it. The second is another possibility. The third makes you look beyond your first idea.
+
+<CapsuleFigure kind="looks" looks="One: navy-oxford beige-chinos brown-loafers; Two: white-shirt grey-trousers brown-loafers; The third?: brown-loafers" caption="The Brown loafers are on the wishlist. Here are two possible outfits. What would you wear them with next?" />
+
+Three is a useful question, not a pass mark. If you find fewer than three, name the particular purpose the piece serves, such as a special occasion or a look you love to wear. Even three good ideas on paper do not guarantee you will wear it.
+
+[Try the three-outfit test →](./learn/outfits.md#the-three-outfit-test)
+
+::::
+
+:::: home-section
+
 The principles {.eyebrow}
 
-## Nine choices behind every good capsule
+## What matters when you choose
 
-Three for choosing a piece, three for combining, two for the review, and one for every moment. Each is a choice between two good things. When they pull apart, take the one on the left.
+These three choices are at the heart of our approach. The full set of nine principles covers choosing, combining and reviewing your clothes.
 
 ::: home-values
 
-1. ![Navy oxford shirt](/everyday/navy-oxford.webp) ![Beige camp-collar shirt](/everyday/beige-camp-shirt.webp) ![Black shirt](/everyday/black-shirt.webp) **Your life** _over the list_ A shirt for the office, one for the weekend, one for an evening out: the week you live, not someone else’s ten essentials.
-2. ![White shirt](/everyday/white-shirt.webp) ![Black trousers](/everyday/black-trousers.webp) **Fit** _over trend_ The plainest pieces in the capsule. A plain piece that fits beats a fashionable one that does not.
-3. ![Grey trousers](/everyday/grey-trousers.webp) ![Black loafers](/everyday/black-loafers.webp) **Quality** _over quantity_ Wool flannel and polished leather. Each piece is worn often, so it has to last.
-4. ![Grey T-shirt](/everyday/grey-tshirt.webp) ![Navy bomber jacket](/everyday/navy-bomber.webp) ![Beige chinos](/everyday/beige-chinos.webp) **The set** _over the piece_ Three pieces chosen to be worn together. A fine piece that goes with nothing else is still a cost.
-5. ![Grey T-shirt](/everyday/grey-tshirt.webp) ![Black trousers](/everyday/black-trousers.webp) ![Black loafers](/everyday/black-loafers.webp) **The outfit** _over the count_ One of the thirty-six combinations, and not one you would wear. A count is a ceiling. An outfit has a name.
-6. ![White sneakers](/everyday/white-sneakers.webp) **Versatility** _over novelty_ One pair of shoes, in three of the five outfits. A piece earns its place by the outfits it makes.
-7. ![Burgundy shirt](/everyday/burgundy-shirt.webp) **Wearing** _over owning_ The Burgundy shirt is liked, owned, and in no outfit. The test of a capsule is how much of it you wore.
-8. ![Brown loafers](/everyday/brown-loafers.webp) **A named gap** _over an impulse_ The Brown loafers are the one piece still to get, with three outfits already named. Buy last, and only what you can name.
-9. ![Light jeans](/everyday/light-jeans.webp) ![Grey wool coat](/everyday/grey-coat.webp) **Your judgement** _over the algorithm’s_ Two good pieces, left out of this capsule by choice. AI may ask questions. You decide.
+1. ![Navy oxford shirt](/everyday/navy-oxford.webp) ![Beige camp-collar shirt](/everyday/beige-camp-shirt.webp) ![Black shirt](/everyday/black-shirt.webp) **Your life** _over the list_ Dress for your week, not someone else’s idea of essentials.
+2. ![Grey T-shirt](/everyday/grey-tshirt.webp) ![Black trousers](/everyday/black-trousers.webp) ![Black loafers](/everyday/black-loafers.webp) **The outfit** _over the count_ A large number of combinations does not tell you which ones you would enjoy wearing.
+3. ![Light jeans](/everyday/light-jeans.webp) ![Grey wool coat](/everyday/grey-coat.webp) **Your judgement** _over the algorithm’s_ A tool can show possibilities and ask questions. You decide what belongs.
 
 :::
 
-[Read the principles, each shown on the example →](./principles.md)
+[See all nine principles →](./principles.md)
 
 ::::
 
@@ -99,53 +107,53 @@ Three for choosing a piece, three for combining, two for the review, and one for
 
 The strategy {.eyebrow}
 
-## Four ideas do most of the work
+## What makes pieces work together?
 
 ::: home-idea
 
-### 1. A few colours that all go together
+### Start with a palette
 
-Pick a handful of neutrals to carry the capsule, and one accent to stand out. When the colours agree, the pieces do too, and you stop checking whether this shirt goes with those trousers.
+A familiar palette can make it easier to combine pieces. It can be colourful or quiet: choose what you enjoy, and explore contrast and texture.
 
-[Colour and Palette →](./learn/palette.md)
+[Choose your colours →](./learn/palette.md)
 
-<CapsuleFigure kind="palette" />
+<CapsuleFigure kind="palette" caption="Five neutrals and a burgundy accent in the Everyday capsule." />
 
 :::
 
 ::: home-idea
 
-### 2. Every top with every bottom
+### Find the combinations you like
 
-This is the test that makes a capsule. Lay each top against each bottom. Six tops and three bottoms give eighteen pairs, and a piece that fails most of its pairs does not belong.
+Try each top with each bottom. Mark them yes, maybe or no. You do not have to fill the whole grid with yeses: knowing which pairs do not work is just as useful.
 
-[Every top with every bottom →](./learn/palette.md#every-top-with-every-bottom)
+[Try the pairing grid →](./learn/palette.md#every-top-with-every-bottom)
 
-<CapsuleFigure kind="matrix" />
-
-:::
-
-::: home-idea
-
-### 3. Pieces from the middle of the scale
-
-Every piece sits somewhere between smart and casual. The ones in the middle go both ways, so they make the most outfits. An outfit holds together when its pieces sit close on the scale.
-
-[Versatility →](./learn/versatility.md#the-formality-scale)
-
-<CapsuleFigure kind="ladder" />
+<CapsuleFigure kind="matrix" caption="18 top-and-bottom pairs. The named ones appear in saved outfits; an empty cell is an open question." />
 
 :::
 
 ::: home-idea
 
-### 4. Count the outfits, not the clothes
+### Dress for the occasion
 
-For each piece, count the outfits it is in. A piece in three outfits is doing its job. A piece in none is a question to answer before you buy anything else.
+A smart shirt can look more relaxed with sneakers. A tailored trouser might not work with every casual top. Think about the formality and the fabric of the whole outfit, not just each piece’s colour.
+
+[Explore versatility →](./learn/versatility.md)
+
+<CapsuleFigure kind="ladder" caption="A way to compare how smart or casual the pieces look. The order is a judgement, not a rating." />
+
+:::
+
+::: home-idea
+
+### Count the outfits, not the clothes
+
+Count the outfits each piece appears in. Look for pieces doing several jobs, and investigate the ones doing none. A count tells you about your plans, not what you have actually worn.
 
 [Count the outfits →](./learn/outfits.md#count-the-outfits)
 
-<CapsuleFigure kind="tally" />
+<CapsuleFigure kind="tally" caption="The White sneakers appear in three saved outfits. The Burgundy shirt appears in none." />
 
 :::
 
@@ -157,21 +165,46 @@ For each piece, count the outfits it is in. A piece in three outfits is doing it
 
 The method {.eyebrow}
 
-## Build yours in an afternoon, from what you own
+## Start with your wardrobe or with a capsule in mind
 
-You start with the clothes you already have and buy nothing until the end. The guide walks through nine short steps. These are the five stages.
+There are two ways into the same method.
+
+- **Discover what you already have.** Start with your wardrobe. Find the pieces that work together, and group them into capsules for your life.
+- **Imagine what you want.** Start with a purpose, such as a new season, a special occasion or a simpler everyday wardrobe. Picture the outfits and work back to the pieces. Reuse what you own, and consider what you still need.
+
+In the Everyday example, imagine the smarter outfits you would like to wear. The White shirt and Grey trousers are already there; the Brown loafers are a possibility to explore.
+
+<CapsuleFigure kind="looks" looks="Already owned: white-shirt grey-trousers black-loafers; Another option: white-shirt grey-trousers brown-loafers" caption="Start from an outfit you want, reuse the pieces you have, and explore what a new piece would change." />
+
+The same five stages help either way. If you start with a purpose, describe it before auditing your clothes.
 
 ::: timeline
 
-1. **Audit** Lay out what you own. Nothing is thrown away.
-2. **Choose** Write what the capsule is for, pick the colours, then the pieces.
-3. **Combine** Build and name the outfits you will really wear.
-4. **Check** Read the counts and the gaps. Name what is missing.
-5. **Wear** Live in it for a season, then review.
+1. **Audit** See what you own and what you enjoy wearing. Keep the rest in your wardrobe.
+2. **Choose** Describe your week, weather and style. Pick pieces that fit.
+3. **Combine** Build outfits for the occasions you actually have.
+4. **Check** Look for gaps, pieces in no planned outfit and things you depend on too much.
+5. **Wear and review** Notice what works in real life. Keep, add, repair or let go according to your goal.
 
 :::
 
-[Building a Capsule, step by step →](./learn/building-a-capsule.md)
+[Build a capsule, step by step →](./learn/building-a-capsule.md)
+
+::::
+
+:::: home-section
+
+The long term {.eyebrow}
+
+## A wardrobe that evolves with you
+
+A capsule helps you buy more thoughtfully and, if you want, buy less. For fewer daily decisions, start with a compact set of favourite outfits. Wear it for a while, then consider which clothes you no longer need. As pieces wear out, replace only what still serves you and take the opportunity to choose better quality when your budget allows.
+
+If you buy the Brown loafers, add them to your wardrobe once and reuse them in other capsules. If the Black loafers already cover your needs, leave the new pair on the wishlist.
+
+<CapsuleSheet variant="strip" only="brown-loafers,black-loafers" caption="One pair on the wishlist, one already owned. Compare the roles they serve before choosing another pair." />
+
+[Buying well →](./learn/buying.md) · [Simplifying your wardrobe →](./learn/maintenance.md#simplifying-your-wardrobe)
 
 ::::
 
@@ -179,21 +212,21 @@ You start with the clothes you already have and buy nothing until the end. The g
 
 The Canvas {.eyebrow}
 
-## A board for your capsule, and an AI that asks questions
+## Put the idea into practice
 
-The Canvas holds your wardrobe, the capsules you choose from it, and the outfits you build. Its AI is a tool for thought, following Advait Sarkar’s TED talk “[How to stop AI from killing your critical thinking](https://www.ted.com/talks/advait_sarkar_how_to_stop_ai_from_killing_your_critical_thinking)”: AI should “challenge, not obey”.
+The Canvas gives you a place to see your clothes together, build a capsule and save outfits. It shows counts and gaps rather than rating your wardrobe. Its approach to AI follows [Advait Sarkar’s talk](./research/sources.md#sources-for-the-ai-approach): AI should “challenge, not obey”.
 
 ::::
 
 ::: home-pillars
 
-1. **Made for capsules** Wardrobe, capsules, outfits: the three levels of the guide. The board shows counts and gaps, and never a score.
-2. **An AI that challenges** When you ask, it questions your choices: a gap, an overlap, a piece that makes no outfit. It never fills the capsule, and it never shops for you.
-3. **Yours and private** Your board stays in your browser. AI is optional, and runs with a model you choose, on your own machine or with your own key.
+1. **Explore visually** See your pieces and try them together before making a decision.
+2. **An AI that challenges** Ask it to question your capsule or suggest owned pieces for an outfit. It never fills the capsule, shops for you or changes your saved board.
+3. **Keep control** Your board stays in your browser. If you use AI, your browser communicates directly with the model you choose.
 
 :::
 
-[Open the Canvas](./canvas/index.md){.home-button} Press **Start demo** to explore the example, the Everyday capsule for Spring 2027, or begin with an empty board.
+[Open the Canvas](./canvas/index.md){.home-button} Choose **Start demo** to explore the illustrated Everyday capsule, or begin with your own clothes.
 
 :::::
 
@@ -201,20 +234,21 @@ The Canvas holds your wardrobe, the capsules you choose from it, and the outfits
 
 Questions {.eyebrow}
 
-## What people ask first
+## Before you start
 
 ::: home-questions
 
-1. **Do I have to throw my clothes away?** No. A capsule is a selection. The rest of your wardrobe stays where it is, and nothing is thrown away when you audit. [More →](./learn/building-a-capsule.md#_1-audit-your-wardrobe)
-2. **Do I have to buy new clothes?** Usually not. Most of a first capsule is already in your wardrobe. In the example, thirteen of fourteen pieces are owned. [More →](./learn/buying.md#buy-last)
-3. **How many pieces should it have?** There is no right number. It depends on your week, your laundry, and your weather. The example has thirteen. [More →](./learn/how-many-pieces.md)
-4. **Is this only for men?** No. The example is a menswear capsule, and the ideas are the same for any wardrobe. A dress simply fills two roles at once. [More →](./learn/other-capsules.md#wardrobes-with-dresses-and-skirts)
-5. **What if I do not wear navy or black?** The method works with any colours that go together. Start from the neutrals you already wear most. [More →](./learn/palette.md#if-these-are-not-your-colours)
-6. **Will I get bored?** Some people do, and the guide says so. Variety comes from texture, layers, and one accent, not from more clothes. [More →](./learn/why.md#what-it-costs-you)
+1. **Do I have to throw clothes away?** No. Start by choosing a capsule. If you want to own less, wearing it helps you decide what you can let go of later. [More →](./learn/maintenance.md#simplifying-your-wardrobe)
+2. **Do I need to buy anything?** Start with what you own. When you do buy, think about how you would use it. [More →](./learn/buying.md#buy-last)
+3. **Is there a right number of pieces?** No. It depends on your week, weather and laundry. [More →](./learn/how-many-pieces.md)
+4. **Do I need neutral colours?** No. Start with colours you enjoy and check how they work together. [More →](./learn/palette.md#if-these-are-not-your-colours)
+5. **Is a capsule only for menswear?** No. The example shows menswear, but the method works for different wardrobes. [More →](./learn/other-capsules.md#wardrobes-with-dresses-and-skirts)
+6. **Can I have more than one capsule?** Yes. Make one for work, a season or a trip, or use your whole wardrobe as one. Pieces can be shared. [More →](./learn/other-capsules.md#several-capsules-from-one-wardrobe)
+7. **What if I get bored?** Adjust the pieces, colours or outfit formulas. A capsule is a working collection, not a permanent rule. [More →](./learn/why.md#what-it-costs-you)
 
 :::
 
-[All the questions people ask →](./learn/questions.md)
+[More questions and answers →](./learn/questions.md)
 
 ::::
 
@@ -222,19 +256,19 @@ Questions {.eyebrow}
 
 The guide {.eyebrow}
 
-## Learn it in four parts
+## Where to go next
 
-The guide follows one invented example, the Everyday capsule for Spring 2027: thirteen owned pieces, one still to get, and five outfits. Every picture is drawn from its pieces.
-
-The [Research](./research/index.md) library holds the sources the guide is built on, and says which popular claims have none. To run your own copy of the site, see [Project](./project/index.md).
+Follow the Everyday capsule through the guide, then apply the same questions to your own wardrobe. It is deliberately unfinished, so you can see how the method handles real trade-offs.
 
 ::: home-guide
 
-1. [Start here](./learn/what-is-a-capsule.md) What a capsule is, why to build one, and the example in full.
-2. [Strategy](./learn/your-life.md) Your week, colour, fit and fabric, versatility, and how many pieces.
-3. [Method](./learn/building-a-capsule.md) Nine steps, then outfits, buying well, and upkeep.
-4. [Reference](./learn/rules-of-thumb.md) Rules of thumb, common mistakes, other capsules, questions, a glossary.
+1. [Start here](./learn/what-is-a-capsule.md) Understand the idea and see the whole example.
+2. [Strategy](./learn/your-life.md) Choose pieces around your life, colours, fit and versatility.
+3. [Method](./learn/building-a-capsule.md) Build, test, buy thoughtfully and review.
+4. [Reference](./learn/rules-of-thumb.md) Look up rules of thumb, mistakes and practical questions.
 
 :::
+
+Curious about the ideas behind the method? Explore the [Research library](./research/index.md). To run your own copy, see [Project](./project/index.md).
 
 ::::

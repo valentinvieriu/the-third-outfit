@@ -32,6 +32,17 @@ _Decision record · 5 December 2026_
 | The mark, a rail of five pieces               | A hanger whose hook is a 3, with one shoulder left open.                                |
 | Saved boards                                  | Unchanged. The browser keeps them under the old `capsule-planner` key, so none is lost. |
 
+## Update · 7 December 2026
+
+The name stays. The positioning has broadened since the decision above.
+
+- The headline is now **“Make more of your wardrobe.”** Owning fewer, better pieces remains a meaningful goal; it is not the only reason to build a capsule.
+- The home page now explains the capsule idea first, then introduces the question behind the name.
+- Start with the wardrobe you own or with a capsule in mind. A wardrobe can hold several overlapping capsules. Use them to plan what you wear, decide what to buy or simplify over time.
+- The third outfit is a useful question, not a buying threshold. A piece can serve a single important purpose.
+
+The original nameplate and decision table are retained as a record of 5 December.
+
 ## Why this name
 
 - **The third is the one that tests.** The first outfit is the one you pictured when you saw the piece. The second is usually a small change to it. The third asks the piece to do a job it was not chosen for. For the Brown loafers, the office outfit and the meeting outfit come at once. The third is the weekend, with the Beige camp-collar shirt and the Beige chinos, where the loafers take a job the White sneakers do today.
@@ -68,7 +79,7 @@ One source singles out the third. The editorial blog of [David Jones](https://da
 
 ### A reading to grow into
 
-The three outfits can also be read as three questions. This is not in the guide yet.
+The three outfits can also be read as three questions. The same progression informs the guide’s five questions about an outfit.
 
 | Outfit     | Question                     | What it tests   |
 | ---------- | ---------------------------- | --------------- |
@@ -76,19 +87,19 @@ The three outfits can also be read as three questions. This is not in the guide 
 | The second | How else could I wear it?    | Versatility     |
 | The third  | Would I actually wear it?    | Wearing         |
 
-The Burgundy shirt is the case for the third question. It makes three outfits on paper and is in none. **Three is a question, never a score.**
+The Burgundy shirt illustrates the third question. It has three proposed outfits on paper but is in none of the five saved outfits. **Three is a question, never a score.**
 
 ## One question, asked three times
 
-The [principles](../principles.md) say a capsule is judged three times. The question works at each.
+The [principles](../principles.md) group decisions into choosing, combining and reviewing. The question works at each.
 
 1. **Choose.** Before a piece joins. The Brown loafers go on the wishlist with three outfits named.
 2. **Combine.** For a piece already there, [count the outfits](../learn/outfits.md#count-the-outfits) it is in. The White sneakers are in three, most pieces are in one, and the Burgundy shirt is in none.
-3. **Review.** At the end of the season. The Burgundy shirt has three outfits on paper and was worn in none. The third outfit on paper is not the third outfit worn, and the [seasonal review](../learn/maintenance.md#the-seasonal-review) asks which it was.
+3. **Review.** At the end of the season. The Burgundy shirt has three outfits on paper, but the invented example has no wear history. The [seasonal review](../learn/maintenance.md#the-seasonal-review) asks what you actually wore.
 
-<CapsuleSheet variant="strip" only="burgundy-shirt" label="Three on paper" note="With grey, all dark, off duty. Worn in none." caption="The honest counter-case. The shirt passes the test and stays on the hanger, so the home page shows it straight after the question." />
+<CapsuleSheet variant="strip" only="burgundy-shirt" label="Three on paper" note="With grey, all dark, off duty. In no saved outfit." caption="Three ideas to try, not proof that the shirt belongs in a spring capsule." />
 
-Five of the nine principles sit inside the question: the set over the piece, the outfit over the count, versatility over novelty, a named gap over an impulse, and your judgement over the algorithm’s. Wearing over owning comes in only through the Burgundy shirt. Fit and quality are not in it at all.
+Five of the nine principles sit inside the question: the set over the piece, the outfit over the count, versatility over novelty, a reason over an impulse, and your judgement over the algorithm’s. Wearing over owning comes in only through the Burgundy shirt. Fit and quality are not in it at all.
 
 ## Where it does not stretch
 
@@ -126,7 +137,7 @@ The rule itself is folk wisdom. No source found credits it to a person or a book
 ## The catch
 
 - **A neighbour in the word “third”.** The [third piece rule](https://www.thewardrobeconsultant.com/blog/the-third-piece-rule-a-simple-trick-for-instant-style) is styling advice: a top, a bottom, and a third piece such as a jacket to finish the outfit. It has many articles, and some readers will hear it first.
-- **A rule of thumb in the title.** The guide’s own example passes the test and stays unworn. The home page says so, straight after the question.
+- **A rule of thumb in the title.** The Burgundy shirt has three proposed outfits but no saved outfit. The example has no wear history. The home page explains that three ideas on paper do not guarantee wear.
 - **It names the moment of buying,** in a guide that says buy last. The question is a brake, and the headline has to make that plain.
 - **A promise the board does not keep yet.** Challenge a piece is not built.
 - **Search.** Today the phrase returns costume slots in video games and wedding outfit changes.
@@ -179,7 +190,7 @@ The [app comparison](./apps/index.md) covers 23 wardrobe apps. Their names fall 
 
 The smaller projects in [Indie apps for capsule looks](./indie-capsule-apps.md) and [Wardrobe software and startups](./wardrobe-software.md) repeat the pattern: ChromaCloset, Vibed Closet, Closet Lint and ClosetLog in the first family, CapsuleTravel and Travel Packing Optimizer in the second.
 
-**None of the 23 names the set.** Each name is about one cupboard, one function or one person getting dressed. None says that the pieces go with each other, which is the whole idea of a capsule and the second of the [principles](../principles.md): the set over the piece. Outside the comparison, two names come near it. Ensemble and Put Together both describe one outfit being assembled.
+**None of the 23 names the set.** Each name is about one cupboard, one function or one person getting dressed. None says that the pieces go with each other, which is the whole idea of a capsule and one of the [principles](../principles.md): the set over the piece. Outside the comparison, two names come near it. Ensemble and Put Together both describe one outfit being assembled.
 
 ### Five tests
 
@@ -263,8 +274,8 @@ Eighteen names came out of two earlier reviews. Read each with the line undernea
 | Name and headline                                                | Why it fits                                                                                                                                                               | The catch                                                            |
 | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
 | **Of a Piece**<br>_Fewer pieces, more outfits._                  | An idiom for things that form one whole, built on the guide’s own word. The plural in the headline answers the singular in the name.                                      | Not every reader knows the idiom, and “in Of a Piece” stumbles.      |
-| **Set Piece**<br>_Choose the set. Then the piece._               | The second [principle](../principles.md), the set over the piece, as an everyday phrase for something carefully composed.                                                 | Football and theatre come to mind first.                             |
-| **Everything Gets Worn**<br>_One shirt is in no outfit. Why?_    | Already a line on the [home page](../index.md). It states the aim without saying “less”.                                                                                  | Three words is long for a name, and “gets worn” can mean wears out.  |
+| **Set Piece**<br>_Choose the set. Then the piece._               | The [principle](../principles.md) of the set over the piece, as an everyday phrase for something carefully composed.                                                      | Football and theatre come to mind first.                             |
+| **Everything Gets Worn**<br>_One shirt is in no outfit. Why?_    | A line from an earlier version of the home page. It states the aim without saying “less”.                                                                                 | Three words is long for a name, and “gets worn” can mean wears out.  |
 | **Worn With**<br>_Navy oxford shirt, worn with Grey trousers._   | The caption under a catalogue photograph. It names how one piece relates to the next.                                                                                     | It ends on a preposition and sits close to Worn Together.            |
 | **Sett**<br>_Five neutrals and one accent._                      | A weaver’s word for the thread count of a cloth. In tartan, the sett is the pattern written as a count of threads per colour, much like a [palette](../learn/palette.md). | It looks like a misspelling of “set”, and it is also a badger’s den. |
 | **Complement**<br>_What completes the set, and what is missing?_ | Pieces that complete each other, “a full complement”, and in mathematics the part that is missing, which is how the board reports a [gap](../canvas/using.md).            | People will write “compliment”.                                      |

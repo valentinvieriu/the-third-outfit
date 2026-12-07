@@ -27,7 +27,7 @@ const base = process.env.BASE_PATH ?? "/",
     "manifesto-closing",
   ] as const,
   description =
-    "How to build a capsule wardrobe: a strategy, a small set of pieces that work together, outfits, upkeep, and ideas, with a board to plan it.";
+    "Make more of your wardrobe: discover capsules, build outfits you enjoy, and shape a wardrobe that makes life easier.";
 
 export default defineConfig({
   markdown: {
@@ -127,7 +127,7 @@ export default defineConfig({
     sidebar,
     outline: { level: "deep" },
     footer: {
-      message: "Fewer pieces, more outfits.",
+      message: "Make more of your wardrobe.",
     },
   },
 });

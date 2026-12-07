@@ -7,7 +7,7 @@ description: A closer look at vibe-coded wardrobe apps on GitHub, Reddit and Hac
 
 _Checked 4 December 2026 · Companion to [Wardrobe software and startups](./wardrobe-software.md)_
 
-**What else can I wear with this shirt?** Start with one piece and look for alternatives. **What can I leave out of the bag?** Start with a week of outfits and look for pieces that do several jobs. A tool can be good at one and poor at the other.
+**What else can I wear with this shirt?** Start with one piece and look for alternatives. **What can I leave out of the bag?** Start with a week of outfits and look for pieces that do several jobs. These are two different jobs: exploring alternatives around one piece and choosing a small set for several days. This review looks at how independent developers approach them.
 
 The closest examples are **ChromaCloset** for building around one piece, **CapsuleTravel** for turning a wardrobe into a daily lookbook, and **LugaFata** for recording what happened after the plan. One of the clearest accounts of how to choose the combinations came from [someone using a spreadsheet](#what-wearers-actually-tried).
 

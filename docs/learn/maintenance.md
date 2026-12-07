@@ -7,11 +7,11 @@ _Method · 4 of 4_
 
 # Maintenance
 
-A capsule is chosen for a season, so it needs a short review when the season changes. The routine is small: notice what you wear, review once, rotate, and look after the pieces.
+A capsule can change as your life does. Review it when it stops being useful, when the season changes, or whenever you feel like it. The routine is small: notice what you wear, review once, rotate, and look after the pieces.
 
 ## Notice what you wear
 
-A review is only as good as what you remember, and memory is poor at this. Use a simple record.
+If you want to know what you have actually worn, a simple record can help.
 
 - **Turn the hanger.** At the start of the season, hang every shirt with the hook facing the wrong way. After you wear one, turn the hook the normal way. At the end, the pieces still backwards were not worn.
 - **Keep a note.** One line a day on your phone: the pieces you wore. A week is enough to see a pattern.
@@ -20,20 +20,20 @@ Neither method needs the Canvas. Both give the review a fact to start from.
 
 ## The seasonal review
 
-Do this when the season changes. It takes about an hour.
+Try this when the season changes or whenever it feels useful. It can take as little as an hour.
 
 1. **List what you wore.** Use the hangers or the note. Write down the pieces worn often, the pieces worn once, and the pieces not worn at all.
 2. **Check the condition of each piece.** Look for worn cuffs, loose buttons, scuffed shoes, a hem that has come down. Sort the pieces into fine, needs mending, and finished.
 3. **Re-count the outfits.** Which pieces still make several outfits? Which make none? A count of 0 is a question, not a verdict.
-4. **Decide the season.** For each piece, ask whether it belongs to the next season. A piece tagged only for the season that is ending leaves the capsule. A piece tagged for the next season joins it.
-5. **Write the gaps down.** Anything missing goes on the wishlist as an entry with a name, a gap and three outfits. See [the wishlist](./buying.md#the-wishlist).
+4. **Decide the season.** For each piece, ask whether it belongs to the next season. Use the season tags as a starting point, then decide what fits the weather and the next brief.
+5. **Write the gaps down.** Write down the gaps that matter and the outfits each missing piece might make. See [the wishlist](./buying.md#the-wishlist).
 
 ::: info In the Everyday capsule
-Spring 2027 has ended. The review runs like this.
+Imagine that Spring 2027 has ended. The example has saved outfits, but no wear history. Here is how to use the plans in a seasonal review.
 
-**Worn.** The White sneakers carry three of the five outfits, so they are worn most. The Burgundy shirt is in no outfit.
+**Check the wear record.** The White sneakers appear in three saved outfits. Compare those plans with what you actually wore. The Burgundy shirt is in no saved outfit.
 
-**The Burgundy shirt.** It is the one accent, and it is tagged Fall and Winter. It was a question all spring: would it be worn, and with which trousers? The decision is that it moves to the autumn capsule. It is not retired. A piece that is out of season is not a piece that failed.
+**The Burgundy shirt.** It is the one accent, and it is tagged Fall and Winter. It was a question all spring: would it be worn, and with which trousers? One possible decision is to move it to the autumn capsule. It is not retired. A piece that is out of season is not a piece that failed.
 
 **What leaves.** The Beige camp-collar shirt and the Grey T-shirt are tagged Spring and Summer. They leave for autumn, and they stay in the wardrobe.
 
@@ -52,7 +52,7 @@ The count of every capsule is a fact about that capsule alone. The Spring 2027 c
 
 On the Canvas, the next season is a new capsule made from the same wardrobe. A piece can be in several capsules, so nothing is deleted.
 
-Make the new capsule, give it a name and a season, and add the pieces. Pieces that suit both seasons stay in both. In the Everyday capsule, the Grey trousers, White shirt, Black loafers and Black leather watch are tagged all four seasons and belong in every capsule. The Navy oxford shirt, Navy bomber jacket and Beige chinos are tagged for both Spring and Fall (the app’s word for autumn), so they carry across.
+Make the new capsule, give it a name and a season, and add the pieces. Pieces that suit both seasons stay in both. In the Everyday capsule, the Grey trousers, White shirt, Black loafers and Black leather watch are tagged all four seasons and are candidates for capsules in other seasons. The Navy oxford shirt, Navy bomber jacket and Beige chinos are tagged for both Spring and Fall (the app’s word for autumn), so they carry across.
 
 The Spring 2027 capsule stays as it is. You can open it next spring and begin from there.
 
@@ -73,11 +73,23 @@ The sources behind this list are in [Research](../research/sources.md#care).
 
 Mend early. A button re-sewn or a hem fixed now costs a few minutes. Left alone, it becomes a ruined piece.
 
-When a piece wears out, check whether the gap it filled is still a gap. If it is, replace it with the same kind of piece, and run the [tests before you buy](./buying.md#tests-before-you-buy). If the gap has gone, do not replace it.
+When a piece wears out, check whether the gap it filled is still a gap. If it is, replace it with the same kind of piece, and run the [tests before you buy](./buying.md#tests-before-you-buy). If the gap has gone, you may decide not to replace it.
+
+## Simplifying your wardrobe
+
+If you would like less to choose from each morning, build a capsule around the outfits you would be happy to repeat. Keep the rest of your wardrobe available while you test it.
+
+1. Choose clothes you enjoy wearing and that cover the occasions, weather and laundry cycle you need.
+2. Put the pieces outside the capsule to one side temporarily. Notice whether you miss them and why.
+3. After a few weeks, check whether the smaller selection really makes getting dressed easier.
+4. Decide what to keep for other occasions, what to repair, and what you are comfortable letting go of.
+5. When something needs replacing, ask whether you still need it. If you do, choose a replacement you expect to enjoy and use for a long time, within your budget.
+
+The Everyday capsule leaves the Light jeans and Grey wool coat outside. That is a way to test a narrower choice for spring, not evidence that either piece should be discarded. The coat can be useful in a colder season. Your aim might be a smaller wardrobe overall, or just fewer decisions each morning.
 
 ## Letting a piece go
 
-A piece you no longer wear has three ways out. Sell it, give it away, or recycle it if it is too worn to pass on. Mend it first if a small repair would let someone else wear it.
+You do not need to part with something just because you have not worn it in a while. If you do decide to let it go, you have three options. Sell it, give it away, or recycle it if it is too worn to pass on. Mend it first if a small repair would let someone else wear it.
 
 Pieces do not have to go straight to a decision. A piece that is only out of season stays in the wardrobe. A piece you have decided to part with can be marked **Retired** on the Canvas, so the record stays until it has left the house.
 

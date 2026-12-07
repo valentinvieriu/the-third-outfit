@@ -5,7 +5,7 @@ description: A place for guides, lookbooks, and brands that show what a capsule 
 
 # Inspiration
 
-Links that show what a capsule can look like, and how people build one. Each was opened on 6 or 7 December 2026. Most of these pages sell something or carry affiliate links, and many show womenswear: take the method and leave the products.
+There is more than one way to build a capsule. These guides and lookbooks start from palettes, outfit ideas, individual pieces or a particular occasion. Look for ideas you can apply to the clothes you already own. Most pages sell something or carry affiliate links; there is no need to buy the products they show. Each link was opened on 6 or 7 December 2026.
 
 For a plain definition, see the [Capsule wardrobe](https://en.wikipedia.org/wiki/Capsule_wardrobe) article on Wikipedia.
 

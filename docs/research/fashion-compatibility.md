@@ -7,6 +7,8 @@ description: Research on outfit compatibility, structured garment attributes, da
 
 _Checked 5 December 2026 · Exploratory technical research · Companion to [Fashion datasets](./fashion-datasets.md), [Wardrobe software and startups](./wardrobe-software.md), [Indie apps for capsule looks](./indie-capsule-apps.md) and [Imagined capsules](./imagined-capsules.md)_
 
+Can software help choose a group of clothes that makes useful outfits? There are two separate jobs: judging which pieces work together and selecting a small set that covers the occasions you need. This review looks at how researchers approach both, and what they cannot yet tell us about personal taste or actual wear.
+
 ## Findings at a glance
 
 - **Capsule selection is a separate problem from outfit recommendation.** Hsiao and Grauman's 2018 paper is the closest academic match. It learns which attributes go together, then searches for a small set of pieces that makes varied, compatible outfits.

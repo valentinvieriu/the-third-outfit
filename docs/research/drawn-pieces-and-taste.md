@@ -7,7 +7,7 @@ description: Research on drawing a piece from its fields with code, and on learn
 
 _Checked 6 December 2026 · Exploratory research · Companion to [Imagined capsules](./imagined-capsules.md)_
 
-[Imagined capsules](./imagined-capsules.md) asks whether a capsule can be designed from a brief. Two questions follow from it. Can a piece be drawn from its fields, with no photo and no image model? And can a person's taste be learned from the designs they pick, when they cannot put it into words?
+[Imagined capsules](./imagined-capsules.md) asks whether a capsule can be designed from a brief. Two practical questions follow. Could we draw a shirt from its category, colour and other details, without a photo or an image model? Could we learn what someone likes by showing them choices instead of asking them to describe their style?
 
 ## Findings at a glance
 

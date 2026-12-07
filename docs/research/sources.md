@@ -5,7 +5,7 @@ description: Notes on the sources behind the guide, with what each adds and what
 
 # Sources
 
-A source is anything the guide relies on: an article, a book, a video, or a person’s advice. Keep a short note for each, so you can judge how far to trust it.
+These are the references behind Learn: articles, studies, books, videos and personal advice. Each note explains what the source supports, what it leaves uncertain and where the idea appears in the guide.
 
 ## How to note a source
 
@@ -122,7 +122,7 @@ Every link below was opened and read while the guide was written. Where the orig
 
 1. **What it is.** Writers who multiply the pieces in each category to count outfits: Antonio Centeno, “[How to Build an Interchangeable Wardrobe](https://www.artofmanliness.com/style/clothing/build-interchangeable-wardrobe/)”, The Art of Manliness (2013), and “[Build The Interchangeable Wardrobe](https://www.realmenrealstyle.com/build-interchangeable-wardrobe/)”, Real Men Real Style (2021, updated 2026); the same site’s “[162 Rugged Outfits From 15 Pieces](https://www.realmenrealstyle.com/interchangeable-rugged-outfits/)” (updated 2026); Bespoke Unit’s [capsule infographic](https://bespokeunit.com/wp-content/uploads/2017/07/Mens-Capsule-Wardrobe-Infographic-Bespoke-Unit.pdf) (2017); Germain Tailors, “[How Many Suits Does a Man Need?](https://www.germain-tailors.com/blogs/casual-tailored-shirts/how-many-suits-does-a-man-need-building-a-capsule-wardrobe)” (2026); Karen Trefzger, “[Fun With Wardrobe Sudoku](https://www.maximumgratitudeminimalstuff.com/2023/07/fun-with-wardrobe-sudoku-4x4-capsule.html)”, Maximum Gratitude Minimal Stuff (2023).
 2. **What it says.** The product of the counts is given as the number of outfits: 2 × 3 × 5 × 2 = 60, 4 × 4 × 4 × 4 = 256, 6 × 3 × 3 × 3 = 162, “96 total combinations”. Some state the condition. The rugged capsule: “The multiplication only holds if every piece genuinely goes with every other piece.” Germain Tailors: “Not every jacket and trouser combination will look intentional simply because it is mathematically possible.” Trefzger gives two numbers for the same 16 pieces: at least 17 outfits read off a grid, and 256 if everything matches.
-3. **What to check.** The product is a ceiling. None of these pages shows more than seven of its outfits, and none reports wearing them. The 256 appears only in a picture, and the 96 only in a PDF with no sum shown. Bespoke Unit’s own article rules out one pairing its 96 would count, a light blue tie on a light blue shirt. The pages sell a style course or suits, or carry affiliate links.
+3. **What to check.** The product is a ceiling. The multiplication articles with inspected outfit illustrations show no more than seven outfits; Trefzger identifies at least 17 planned outfits from a grid. None establishes that every claimed combination was worn. The 256 appears only in a picture, and the 96 only in a PDF with no sum shown. Bespoke Unit’s own article rules out one pairing its 96 would count, a light blue tie on a light blue shirt. The pages sell a style course or suits, or carry affiliate links.
 4. **Where it goes.** [How Many Pieces](../learn/how-many-pieces.md#the-arithmetic), under [Combinations are not outfits](../learn/how-many-pieces.md#combinations-are-not-outfits); [Common Mistakes](../learn/mistakes.md#reading-the-count-as-a-score); [Rules of Thumb](../learn/rules-of-thumb.md#every-top-with-every-bottom). Not cited in Learn yet. The pages are compared under [interchangeable wardrobes](./interchangeable-wardrobes.md).
 
 ### Menswear craft

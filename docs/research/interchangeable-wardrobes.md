@@ -7,20 +7,20 @@ description: Research on the claim that sixteen pieces make 256 outfits, on the 
 
 _Checked 7 December 2026 · Exploratory research · Companion to [Imagined capsules](./imagined-capsules.md), [Drawn pieces and learned taste](./drawn-pieces-and-taste.md) and [Inspiration](./inspiration.md)_
 
-A menswear article promises "256 Outfits From 16 Pieces Of Clothing". Is that a count of outfits, or a sum? And how do other writers get from a list of pieces to the outfits it makes?
+How many outfits can you really make from sixteen pieces? One menswear article claims 256. This review compares that calculation with two alternatives: planning outfits on a grid and showing complete looks. The distinction matters because a possible combination is not necessarily something you would wear.
 
 ## Findings at a glance
 
 - **The number is a product.** 256 is 4 × 4 × 4 × 4: four pairs of shoes, four shirts, four pairs of trousers and four jackets. It appears in one infographic. The text never works it out.
-- **The picture shows seven.** A week of outfits is drawn, under 3% of the claim, and one of the seven is not among the 256.
+- **The picture shows seven.** Six use a jacket and so belong to the 256 combinations. The seventh has no jacket.
 - **Most writers who multiply state the condition somewhere.** Every piece must go with every other piece. One states it as a promise, one as a definition, and two as a caveat.
-- **A grid promises far less from the same sixteen pieces.** The wardrobe sudoku lays 16 pieces in a 4 by 4 grid and reads off 10 to 17 outfits, each one planned.
+- **A grid starts with planned outfits.** The wardrobe sudoku arranges 16 pieces in a 4 by 4 grid. Different versions identify 10 to 17 outfit ideas, not a limit on what the wardrobe can make.
 - **Some writers claim no total.** They show the outfits they made and stop there.
 - **Everything-with-everything is a design choice with a price.** The one writer who argues it piece by piece also names what it costs: more outfits for fewer situations.
 - **Between possible and worn there are several steps.** Code can take the first. The person takes the rest, and wearing settles the last.
 - **"Matching" is four qualities in prose.** Style, texture, pattern and colour. There are no numbers, and half the advice is about contrast, not likeness.
 - **The drawings are the part to borrow.** One drawing per piece, reused in the inventory and in every outfit.
-- **The guide already teaches the ceiling.** Two of its pages stated a count without it, and the Principles have since been rewritten.
+- **The guide separates possibilities from decisions.** The home page and Principles now explain why the number of possible combinations is not a measure of a good capsule.
 
 This is a review of what a group of articles say, not a decision. Every link was opened on 7 December 2026. The Real Men Real Style infographics, the Bespoke Unit infographic and Primer's outfit images were looked at as pictures. Every other page was read as text, so nothing is claimed here about its images. [Claims that did not hold](#claims-that-did-not-hold) lists what earlier summaries got wrong. Nothing on this page changes the Canvas or the guide.
 
@@ -50,11 +50,11 @@ The same site has a third piece, [The Style Pyramid](https://www.realmenrealstyl
 
 The 2021 article has an infographic titled "16-Piece Interchangeable Wardrobe". It draws the 16 pieces by category and, below them, an outfit for each day from Monday to Sunday. What follows is read from that picture.
 
-- **Seven outfits of 256.** That is under 3%. Every one of the 16 pieces is used at least once.
+- **Seven outfits shown.** Six are among the 256 combinations (about 2.3%). Every one of the 16 pieces is used at least once.
 - **Friday has no jacket.** A shirt, trousers and shoes are drawn. The sum takes one jacket for every outfit, so Friday's outfit is not one of the 256. Counting "no jacket" as a fifth choice would give 4 × 4 × 4 × 5 = 320.
 - **Two days pair the navy jacket with the navy trousers**, as drawn: Wednesday and Sunday.
 - **The text and the picture disagree.** The text says "navy, gray, and olive green for jackets, and brown or black for shoes". The picture has a navy, a brown and an olive jacket and a brown leather jacket, and four pairs of shoes in brown and oxblood. There is no grey jacket and no black shoe.
-- **The other 249 are not drawn.** They include the leather jacket with the grey dress trousers and the oxblood wingtips. Whether that works is a judgement. The article makes it for the reader in advance.
+- **The other 250 are not drawn.** They include the leather jacket with the grey dress trousers and the oxblood wingtips. Whether that works is a judgement. The article makes it for the reader in advance.
 
 The article also says to "Start with two jackets and one pair of good-quality men's shoes". That is sound, and it is a different wardrobe from the one in the headline: two jackets and one pair of shoes with the same shirts and trousers multiply to 32.
 
@@ -89,7 +89,7 @@ The grid has the same shape as the 256 wardrobe: four categories of four. The sa
 Two things follow from the layout. They are our arithmetic, not a claim from these pages.
 
 - **In the ten-outfit grid, every piece is in two outfits and half of them are in three.** Each square is in one row and one column. The eight squares on the diagonals are in a third line.
-- **In the twelve-outfit grid, every piece is in exactly three.** One row, one column and one corner block: 12 outfits of four pieces fill 48 places, and 16 pieces × 3 is 48. That grid passes the [three-outfit test](../learn/outfits.md#the-three-outfit-test) by the way it is built, with outfits that were named before the pieces were chosen.
+- **In the twelve-outfit grid, every piece is in exactly three.** One row, one column and one corner block: 12 outfits of four pieces fill 48 places, and 16 pieces × 3 is 48. That grid gives every piece three planned outfit ideas by construction. The [three-outfit test](../learn/outfits.md#the-three-outfit-test) still asks whether those ideas suit the wearer.
 
 The Vivienne Files' 4x4 is the other layout of sixteen. It groups pieces by their job in the palette, not by category, and is already in the library: see [Human methods](./imagined-capsules.md#_4-human-methods) and [Inspiration](./inspiration.md#guides). Curvy Sewing Collective sets the two side by side: the 4x4 "begins with a color palette and goes from there", and the sudoku is the fixed one, suited to a single purpose or a short trip.
 
@@ -122,7 +122,7 @@ The pages on this page ask four different things of a piece.
 | A line in the grid | The wardrobe sudoku                                                | Sit in two or three outfits that were planned |
 | Three              | The [three-outfit test](../learn/outfits.md#the-three-outfit-test) | Make three outfits that can be named          |
 
-The guide's bar is the lowest of the four in number and the only one that asks for names. A piece does not have to go with everything. The Burgundy shirt goes with little, and the guide keeps it as an open question, not as a failure.
+These tests measure different things, so their thresholds are not directly comparable. The guide's three-outfit question asks for specific ideas without requiring everything to go with everything. The Burgundy shirt has three proposed outfits but none saved: an open question, not a failure.
 
 The guide does use the "everything" bar once, for two categories: [Every top with every bottom](../learn/palette.md#every-top-with-every-bottom). There it is a grid to fill in with yes, maybe or no, and "A “no” is useful." The same grid that the 256 article treats as full, the guide treats as a test that some cells fail.
 
@@ -148,7 +148,7 @@ Where each kind of page stops:
 - **Primer and The Vivienne Files** show outfits someone judged at steps 2 to 4, for a reader who is not them.
 - **The 10x10 challenge**, in [Inspiration](./inspiration.md#guides), is the only method in the library that is step 5.
 
-On the Everyday capsule the steps look like this. Step 1 is 36. Step 2 takes at least three away, and the guide [names them](../learn/how-many-pieces.md#combinations-are-not-outfits). Five outfits are saved, and they cover the three occasions in the brief. The Burgundy shirt has three outfits on paper and has not reached step 5.
+On the Everyday capsule the steps look like this. Step 1 is 36. Step 2 asks you to judge the combinations; the guide [names three to question](../learn/how-many-pieces.md#combinations-are-not-outfits). Five outfits are saved, and they cover the three occasions in the brief. The Burgundy shirt has three proposed outfits on paper. No actual wear is recorded for the invented example.
 
 Reading step 1 as if it were step 5 is the mistake the guide calls [Reading the count as a score](../learn/mistakes.md#reading-the-count-as-a-score).
 
@@ -186,17 +186,15 @@ A mock-up made during this research drew twelve schematic pieces in the same man
 
 What the guide says today:
 
-- **Learn teaches the ceiling.** "The 36 is a ceiling, not a promise" ([Combinations are not outfits](../learn/how-many-pieces.md#combinations-are-not-outfits)). It names three combinations that do not work, and it lists [Reading the count as a score](../learn/mistakes.md#reading-the-count-as-a-score) as a mistake.
-- **The Canvas says the same.** "Nothing to point out. That does not mean the capsule holds."
-- **The home page has a headline of the same kind as the article's.** "Thirteen pieces, thirty-six ways to get dressed", followed by "When every top goes with every bottom, a handful of pieces multiplies." The ceiling is not on that page.
-- **The Principles page named counts without the ceiling.** It said "six tops and three bottoms in five neutrals and one accent make eighteen pairs", and "A piece that goes with five others earns its place." None of its eight principles was about the gap between a combination and an outfit. On 7 December 2026 it was rewritten as nine, in the order a capsule is judged, with [The outfit over the count](../principles.md) added and the three-outfit test set as the bar for versatility.
+- **Possibilities are not outfits.** [How Many Pieces](../learn/how-many-pieces.md) works through the 36 combinations, and [Common Mistakes](../learn/mistakes.md#reading-the-count-as-a-score) explains why the count is not a score.
+- **The home page makes the distinction visible.** It shows the 36 possible combinations alongside the five saved outfits, without claiming that all the remaining ones work.
+- **The nine principles put the outfit before the count.** The three-outfit test is a prompt, with room for pieces that meet a particular need.
+- **Outfits explains the five questions.** [From a combination to an outfit](../learn/outfits.md#from-a-combination-to-an-outfit) brings the framework into the guide. The last question can only be answered by wearing the clothes.
 
 What is open:
 
-- Whether the home page headline should carry the ceiling. The Principles now do.
-- Whether Learn should describe the three-outfit test against the other three bars in [section 4](#_4-everything-with-everything-argued-piece-by-piece). The Principles now say a piece does not have to go with everything. Learn does not say so yet.
-- Whether a grid of planned outfits has a place in Learn, as a way to meet the three-outfit test for every piece at once.
-- Whether formality, cloth and pattern become fields. Three research pages now arrive at the same gap.
+- Whether a grid of planned outfits would be a useful optional exercise or feature.
+- Whether formality, cloth and pattern should become structured fields. Three research pages arrive at the same gap.
 
 ## Claims that did not hold
 

@@ -9,7 +9,7 @@ pageClass: research-study-page
 
 A capsule app can start with a rack of clothes, a finished look or a week you need to dress for. That first screen tells you what the app treats as the job. These examples show where each approach gives the wearer control, what feedback arrives before saving, and what The Third Outfit can borrow.
 
-This page reads a few screens closely. To compare every app side by side, see the [app comparison](./index.md) and the [screen patterns](./patterns.md).
+The examples below look at the details: how you make a choice, what the interface tells you, and how you change your mind. To compare every app side by side, see the [app comparison](./index.md) and the [screen patterns](./patterns.md).
 
 <nav class="research-index" aria-label="Screen study sections">
   <a href="#build-a-capsule"><strong>Build a capsule</strong><small>Count, check or curate pieces</small></a>

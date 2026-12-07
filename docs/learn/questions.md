@@ -13,13 +13,21 @@ Each answer is short. The link at the end goes to the page that covers it proper
 
 ### What is a capsule wardrobe, in one line?
 
-It is a small set of pieces that all go together, chosen for a season or a purpose. Most tops work with most bottoms, so a few pieces make many outfits. See [In one sentence](./what-is-a-capsule.md#in-one-sentence).
+It is a selection of clothes, shoes and accessories chosen to make outfits for a season or a purpose. See [In one sentence](./what-is-a-capsule.md#in-one-sentence).
 
 <CapsuleFigure kind="levels" caption="A wardrobe, the capsule chosen from it, and the outfits it makes." />
 
 ### How is a capsule different from a minimalist wardrobe?
 
 A minimalist wardrobe aims at owning few things. A capsule aims at pieces that go together, and the rest of your wardrobe can be as large as you like. See [What a capsule is not](./what-is-a-capsule.md#what-a-capsule-is-not).
+
+### Can I have several capsules, or just one?
+
+Either. Make overlapping capsules for work, travel, seasons or other purposes, or keep everything in one. Some pieces may be in no capsule at all. See [Several capsules from one wardrobe](./other-capsules.md#several-capsules-from-one-wardrobe).
+
+### Can a capsule help me own fewer, better clothes?
+
+Yes, if that is what you want. Try a compact selection of outfits before letting anything go. Gradually decide what you no longer need, repair what you love, and choose replacements carefully. See [Simplifying your wardrobe](./maintenance.md#simplifying-your-wardrobe).
 
 ### Is it only for men, or only for office jobs?
 
@@ -31,11 +39,11 @@ No. Sorting your wardrobe into piles does not remove anything. Pieces outside th
 
 ### Won’t I be bored?
 
-Boredom is a real risk when every piece is plain. Texture, a single accent and a few outfits you like are the usual answer. See [Texture](./fit-and-fabric.md#texture).
+Boredom is a real risk when every piece is plain. Try more colour, interesting patterns, texture, or new outfit ideas. See [Texture](./fit-and-fabric.md#texture).
 
 ### Does it save money?
 
-It can, because you buy last and only a gap you can name. The guide does not promise it: nobody has measured what a capsule does to spending over years. See [What the evidence says](./why.md#what-the-evidence-says).
+It can, if planning helps you make purchases you use and avoid ones you regret. The guide does not promise it: nobody has measured what a capsule does to spending over years. See [What the evidence says](./why.md#what-the-evidence-says).
 
 ### Is it better for the environment?
 
@@ -43,13 +51,13 @@ Wearing what you own for longer is what lowers the footprint of clothes. A capsu
 
 ### What about sport, sleepwear and underwear?
 
-They stay outside the capsule. A capsule answers the week you dress for, and these have their own routines. See [What stays outside](./your-life.md#what-stays-outside).
+They can stay outside an everyday capsule or form a capsule of their own. A capsule answers the week you dress for, and these have their own routines. See [What stays outside](./your-life.md#what-stays-outside).
 
 ## Getting started
 
 ### Do I have to buy new clothes?
 
-Usually not. Most of a first capsule is clothes you own already: 13 of the 14 pieces in the Everyday capsule. Buying comes last. See [Buy last](./buying.md#buy-last).
+Usually not. Most of a first capsule is clothes you own already: 13 of the 14 pieces in the Everyday capsule. Start with what you own, and add pieces as you discover what you want. See [Start with what you own](./buying.md#buy-last).
 
 ### How many pieces should it have?
 
@@ -69,7 +77,7 @@ Yes. A small wardrobe that works may already be a capsule. Build its outfits and
 
 ### What if my work needs a suit or a uniform?
 
-Put the suit in the capsule if it fits the brief, or keep a work capsule apart. A uniform issued by an employer stays outside. See [Work, and uniforms](./other-capsules.md#work-and-uniforms).
+Put the suit in the capsule if it fits the brief, or keep a work capsule apart. A uniform issued by an employer can stay outside or be grouped separately. See [Work, and uniforms](./other-capsules.md#work-and-uniforms).
 
 ### Where do I start on the Canvas?
 
@@ -83,17 +91,17 @@ Use the neutrals you already wear most, such as olive, brown, cream or denim blu
 
 ### Can I have patterns or bright colours?
 
-Yes, in small doses. One or two accents on a few pieces, each passing the same tests as any other piece. See [Accents](./palette.md#accents).
+Yes. One or two accents are an easy place to start, but there is no fixed limit. Test the outfits you like. See [Accents](./palette.md#accents).
 
 ### What if a piece only goes with one thing?
 
-Then it needs a partner, and it is a weak fit for the capsule. Try the three-outfit test before keeping it. See [The three-outfit test](./outfits.md#the-three-outfit-test).
+Ask whether that one outfit covers an important need or whether you can use the piece in other ways. Try the three-outfit test before deciding. See [The three-outfit test](./outfits.md#the-three-outfit-test).
 
 ### What does “versatile” mean for a piece?
 
-Its colour is in the palette, it sits in the middle of the formality scale, it is plain, and it spans seasons and occasions. See [What makes a piece versatile](./versatility.md#what-makes-a-piece-versatile).
+It makes several outfits or serves more than one purpose in your wardrobe. Colour, formality, fabric and weather all affect that. See [What makes a piece versatile](./versatility.md#what-makes-a-piece-versatile).
 
-<CapsuleFigure kind="ladder" caption="Pieces in the middle of the scale go both ways, so they make the most outfits." />
+<CapsuleFigure kind="ladder" caption="Pieces in the middle of the scale may work for both smart and casual outfits." />
 
 ### Does the fit matter more than the brand?
 
@@ -107,7 +115,7 @@ Check where it rests on you: the shoulder seam at the edge of the shoulder, a wa
 
 ### Do shoes and accessories count?
 
-They are pieces like any other. Shoes multiply the combinations, so each pair should go with most of the capsule. Accessories belong to the capsule and are left out of the count. See [The arithmetic](./how-many-pieces.md#the-arithmetic).
+They are pieces like any other. Shoes multiply the combinations, but a pair for a specific occasion can be just as useful as an everyday pair. Accessories belong to the capsule and are left out of the count. See [The arithmetic](./how-many-pieces.md#the-arithmetic).
 
 ### What if my colour is not in the app’s list?
 
@@ -117,9 +125,9 @@ Choose the nearest of the fourteen names and set a **Custom swatch** on the piec
 
 ### What is the difference between a combination and an outfit?
 
-A combination is a count of what the pieces allow. An outfit is a set you have named and would wear. The Everyday capsule has 36 combinations and five outfits. See [Combinations are not outfits](./how-many-pieces.md#combinations-are-not-outfits).
+A combination is one possible set of pieces. An outfit is a set you choose to wear or plan to wear. The Everyday capsule has 36 combinations and five outfits. See [Combinations are not outfits](./how-many-pieces.md#combinations-are-not-outfits).
 
-<CapsuleFigure kind="sum" caption="Thirty-six combinations are what the pieces allow. Five of them are saved as outfits." />
+<CapsuleFigure kind="sum" caption="The example has 36 basic combinations and five saved outfits. The count does not judge the combinations." />
 
 ### Do I need an outfit for every day?
 
@@ -127,11 +135,11 @@ No. Five outfits cover the Everyday capsule’s week, with the Grey trousers wor
 
 ### How do I know a piece is worth keeping in the capsule?
 
-Name three outfits it makes with pieces already there. If you cannot, the piece waits outside. See [The three-outfit test](./outfits.md#the-three-outfit-test).
+Try to name three outfits it makes, or explain which particular need it meets. Then see if you actually wear it. See [The three-outfit test](./outfits.md#the-three-outfit-test).
 
 ### What makes an outfit work?
 
-Two things, most of the time: its colours agree, and its pieces sit close together between smart and casual. Write the reason in one sentence. If you can, you can build the next outfit the same way. See [Why it works](./outfits.md#why-it-works).
+Consider colour, formality, texture, fit, the occasion and how you feel in it. Write the reason in one sentence. If you can, you can build the next outfit the same way. See [Why it works](./outfits.md#why-it-works).
 
 <CapsuleSheet variant="outfits" only="office-day,evening" caption="Office day: smart pieces with one step down. Evening: one colour, different cloths." />
 
@@ -143,7 +151,7 @@ On the Canvas an outfit takes one top. Put one of the two in the top role and na
 
 ### How do I know a piece is worth buying?
 
-Check the three outfits, wait a few weeks, and ask if you would wear it often. See [Tests before you buy](./buying.md#tests-before-you-buy).
+Think about how and when you would wear it, whether it adds something you want, and whether it fits your budget. Waiting or naming three outfits can help if you are unsure. See [Tests before you buy](./buying.md#tests-before-you-buy).
 
 <CapsuleFigure kind="looks" looks="Office: navy-oxford beige-chinos brown-loafers; Meeting: white-shirt grey-trousers brown-loafers; Weekend: beige-camp-shirt beige-chinos brown-loafers" caption="The Brown loafers pass the first check: three outfits with pieces already owned." />
 
@@ -183,7 +191,7 @@ A score would pretend that a capsule can be judged by code. The app reports gaps
 
 ### What does “Possible combinations” count?
 
-Tops × bottoms + dresses, times pairs of shoes, over owned pieces only. The Everyday capsule gives 6 × 3 × 2 = 36. Outerwear and accessories are not counted. See [The arithmetic](./how-many-pieces.md#the-arithmetic).
+Owned tops × bottoms (including skirts), plus dresses, multiplied by pairs of shoes. If there are no shoes, the clothing combinations still count, with a gap for shoes. The Everyday capsule gives 6 × 3 × 2 = 36. Outerwear and accessories are not counted. See [The arithmetic](./how-many-pieces.md#the-arithmetic).
 
 ### What does the AI do, and what does it never do?
 
@@ -208,3 +216,7 @@ No. A piece without a photo is shown as a swatch of its colour. If you want phot
 ### Can I move my board to another computer?
 
 Yes. **Export** downloads the board as a file, with your photos if you tick **Include photos**, and **Import** loads it in the other browser. See [Start demo, export, import](../canvas/using.md#start-demo-export-import).
+
+## On the Canvas
+
+Use [Start demo](../canvas/index.md) to explore the Everyday capsule before entering your own wardrobe. The [Canvas manual](../canvas/using.md) explains all the controls.

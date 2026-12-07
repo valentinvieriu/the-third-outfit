@@ -15,7 +15,7 @@ Most capsule mistakes are visible on the Canvas once you know what to look for. 
 
 **Why it happens.** A capsule looks like a shopping list, so the plan starts at the shop.
 
-**The fix.** Start from what you own. In the Everyday capsule, 13 of the 14 pieces are owned. See [Buy last](./buying.md#buy-last).
+**The fix.** Start from what you own. In the Everyday capsule, 13 of the 14 pieces are owned. See [Start with what you own](./buying.md#buy-last).
 
 ## Copying a list of essentials
 
@@ -25,13 +25,13 @@ Most capsule mistakes are visible on the Canvas once you know what to look for. 
 
 **The fix.** Count your week by occasion, then write the brief. See [Count your week](./your-life.md#count-your-week).
 
-## Too many accents
+## Colours you struggle to wear {#too-many-accents}
 
-**The sign.** Several bright pieces, each in few outfits or none.
+**The sign.** You want to wear your colourful pieces but find it hard to put together outfits with them. The problem is not the number of colours.
 
-**Why it happens.** Colour is the fun part, so it is easy to add more.
+**Why it happens.** Pieces were chosen for their colours in isolation, without trying them together.
 
-**The fix.** Keep one or two accents and run each through the three-outfit test. The Everyday capsule has one, the Burgundy shirt, and it already struggles to find an outfit. See [Accents](./palette.md#accents).
+**The fix.** Try new pairings first. If the colours you own are hard to combine, choose a more coherent palette for this capsule. The Burgundy shirt is the Everyday capsule’s accent. It has three outfit ideas but is in no saved outfit. See [Accents](./palette.md#accents).
 
 <CapsuleFigure kind="palette" caption="One accent among five neutrals is enough to stand out." />
 
@@ -59,11 +59,11 @@ Most capsule mistakes are visible on the Canvas once you know what to look for. 
 
 **Why it happens.** The count is set before the wash cycle is known.
 
-**The fix.** Count the wears in a week. In the Everyday week the Grey trousers are worn three times. See [What sets your number](./how-many-pieces.md#what-sets-your-number).
+**The fix.** Count the wears in a week. In the proposed Everyday week the Grey trousers would be worn three times. See [What sets your number](./how-many-pieces.md#what-sets-your-number).
 
 ## A piece that needs a partner
 
-**The sign.** A piece that works with exactly one other.
+**The sign.** A piece you want to wear is hard to use without buying several other things.
 
 **Why it happens.** The piece is bought for one outfit, not for the capsule.
 
@@ -77,17 +77,17 @@ Most capsule mistakes are visible on the Canvas once you know what to look for. 
 
 **Why it happens.** You buy again what you already like.
 
-**The fix.** Name the difference before you keep both. In the Everyday capsule the Grey trousers and Black trousers are both pleated wool, but they differ in colour and in use: the Grey trousers carry two outfits, the Black trousers one. See [Choose the pieces](./building-a-capsule.md#_4-choose-the-pieces).
+**The fix.** Ask whether both are useful. Repeating a favourite, allowing for laundry or having a spare are good reasons. In the Everyday capsule the Grey trousers and Black trousers are both pleated wool, but they differ in colour and in use: the Grey trousers carry two outfits, the Black trousers one. See [Choose the pieces](./building-a-capsule.md#_4-choose-the-pieces).
 
 <CapsuleSheet variant="strip" only="grey-trousers,black-trousers" label="Alike, not the same" note="The same cut in two colours, with different jobs" />
 
 ## Reading the count as a score
 
-**The sign.** Adding pieces to raise the number of **Possible combinations**.
+**The sign.** Adding pieces mainly to raise the number of **Possible combinations**.
 
 **Why it happens.** A bigger number feels better.
 
-**The fix.** Read the count as a ceiling. The Everyday capsule shows 36, but some of those pairs you would never wear. See [Combinations are not outfits](./how-many-pieces.md#combinations-are-not-outfits).
+**The fix.** Read the count as a ceiling. The Everyday capsule shows 36, but some combinations raise questions about formality or fabric. The five saved outfits are a better place to start. See [Combinations are not outfits](./how-many-pieces.md#combinations-are-not-outfits).
 
 <CapsuleFigure kind="sum" caption="A count of what is possible. It says nothing about what you would wear." />
 
@@ -107,4 +107,8 @@ Most capsule mistakes are visible on the Canvas once you know what to look for. 
 
 **Why it happens.** Once built, a capsule feels finished. Seasons change, and so does your week.
 
-**The fix.** Hold a review at the change of season. On Spring 2027, the Burgundy shirt’s question would be settled there: it moves to the autumn capsule rather than leaving. See [The seasonal review](./maintenance.md#the-seasonal-review).
+**The fix.** Hold a review at the change of season. At the end of Spring 2027, the Burgundy shirt might move to an autumn capsule rather than leave the wardrobe. See [The seasonal review](./maintenance.md#the-seasonal-review).
+
+## On the Canvas
+
+Open a capsule’s **Gaps** and **Outfits** together. Look for unused pieces, then check the occasions and weather in **Notes**. The gaps are prompts, not a score.

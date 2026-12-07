@@ -7,13 +7,29 @@ _Method · 2 of 4_
 
 # Outfits
 
-An outfit is the thing you wear, and a capsule is only as good as the outfits it makes. This page shows how to build one, how to describe it so you can repeat it, and how to count and test what the capsule can do.
+A wardrobe can look wonderful on a rail and still leave you unsure what to wear. Start with a few complete outfits: combinations you would choose for a real day.
 
 ## What an outfit is
 
-An outfit is the set of pieces you wear together on one day. A wardrobe holds every piece, a capsule holds the ones you chose for a season, and an outfit holds the ones you put on. An outfit may belong to one capsule.
+An outfit is a set of pieces you plan to wear together, or have worn together. A wardrobe holds every piece, a capsule holds the ones you chose for a season, and an outfit holds the ones you put on. An outfit may belong to one capsule.
 
 Write each outfit down once it works. A saved outfit is a decision you do not have to make again on a rushed morning.
+
+## From a combination to an outfit
+
+There is a difference between getting the pieces onto the same hanger and having something you want to wear. Ask five questions, in order:
+
+| Question                   | What you are checking                                           |
+| -------------------------- | --------------------------------------------------------------- |
+| **Is it possible?**        | You have the pieces.                                            |
+| **Does it go together?**   | The colours, fabric and level of formality feel right together. |
+| **Where would I wear it?** | It suits an occasion, the weather and any dress code.           |
+| **Do I like it?**          | It feels like you, including when you try it on.                |
+| **Did I wear it?**         | Your experience shows whether it works off the board.           |
+
+<CapsuleFigure kind="looks" looks="On paper: grey-tshirt black-trousers black-loafers; For the office: navy-oxford grey-trousers white-sneakers; On trial: burgundy-shirt grey-trousers black-loafers" caption="A possible combination to question, a named outfit, and a new idea to try. The last step is wearing them." />
+
+The Canvas can count the first kind of possibility. The saved outfits are your decisions, not automatic approvals. The last answer comes from wearing the capsule.
 
 ## Roles
 
@@ -45,7 +61,7 @@ The styling formula is the outfit with the names taken out. Replace each piece w
 | Cool day    | T-shirt + chino + sneaker + jacket       |
 | Evening     | all black, one texture apart             |
 
-The Office day formula has no colour in it. Any smart shirt, any tailored trousers and any clean sneaker fit it, so it still works after a piece wears out and you replace it. Write the formula in the app’s **Styling formula** field.
+The Office day formula has no colour in it. The formula gives you ideas for replacing pieces. Try each new combination rather than assuming it will work. Write the formula in the app’s **Styling formula** field.
 
 ## Why it works
 
@@ -66,34 +82,34 @@ For each piece, count the outfits it is in. The count is a fact, not a score.
 <CapsuleFigure kind="tally" caption="How many of the five outfits each piece is in, most used first." />
 
 - **0.** The Burgundy shirt is in none. A zero means the piece has no job yet. Either an outfit is missing or the piece does not belong. The app lists it as a gap. The [three-outfit test](#the-three-outfit-test) is how to find out which.
-- **1.** Most pieces are in one outfit. That is normal for the first outfits you save, and for tops it is the point: they are the variety. Look harder at a bottom or shoes with a count of 1, because those should do the most work.
+- **1.** Most pieces are in one outfit. That is normal for the first outfits you save, and for tops it is the point: they are the variety. You might want more ways to use a bottom or pair of shoes, but a count of 1 may be entirely fine.
 - **3.** The White sneakers are in three of five outfits: the Office day, the Weekend and the Cool day. That is a dependency. One wet day or one worn-out pair, and most of the casual capsule stops. The Black loafers are the only other owned shoes, and they are the smartest in the capsule. A high count says where the risk is. It does not say the piece is good.
 
 One more thing the counts miss. The app has a **Belt** role, and none of the five outfits uses one. The capsule has no belt, and code does not report that. Decide for yourself whether your clothes need one.
 
 ## The three-outfit test
 
-Before a piece joins the capsule, name three outfits it makes with pieces already there. If you cannot, wait.
+When you are considering a piece, try naming three outfits it makes with what you already own, in this capsule or another. If you find fewer than three, name the particular purpose the piece serves. Dressing for a special occasion or creating a look you love to wear are both good reasons.
 
 Two usually come easily. The first is the outfit you pictured when you saw the piece, and the second is a small change to it. The third takes some looking for. It tells you whether the piece goes with the set or only with one idea. This site is named after it. The rule is passed on by stylists and has no known first author ([The three-outfit rule](../research/sources.md#the-three-outfit-rule)).
 
-The Burgundy shirt passes on paper:
+Here are three outfit ideas for the Burgundy shirt:
 
 <CapsuleFigure kind="looks" looks="With grey: burgundy-shirt grey-trousers black-loafers; All dark: burgundy-shirt black-trousers black-loafers; Off duty: burgundy-shirt beige-chinos white-sneakers" caption="Three outfits made only from pieces the capsule already has." />
 
-Passing on paper is not the same as being worn. The Burgundy shirt is brushed cotton, tagged Fall and Winter, and this is a spring capsule. The test says it fits the capsule. It does not say you will put it on in April. That question belongs to the [seasonal review](./maintenance.md#the-seasonal-review). Three is a question, never a score.
+Finding three ideas is not the same as wearing them. The Burgundy shirt is brushed cotton, tagged Fall and Winter, and this is a spring capsule. The test gives you three candidates to try. It does not say you will put it on in April. That question belongs to the [seasonal review](./maintenance.md#the-seasonal-review). Three is a question, never a score.
 
 ## A week from one capsule
 
-Seven days from the Everyday capsule is a good test. Repeating a piece is fine. The week uses the five saved outfits and two others:
+Plan a week with repeated pieces. This illustrative schedule uses the five saved outfits and two ideas to try; it is not a record of actual wear:
 
 <CapsuleFigure kind="looks" looks="Monday (Office day): navy-oxford grey-trousers white-sneakers; Tuesday (Meeting day): white-shirt grey-trousers black-loafers black-watch; Wednesday (not saved yet): navy-oxford beige-chinos white-sneakers; Thursday (Burgundy shirt trial): burgundy-shirt grey-trousers black-loafers; Friday (Cool day): grey-tshirt beige-chinos white-sneakers navy-bomber; Saturday (Weekend): beige-camp-shirt beige-chinos white-sneakers; Saturday night (Evening): black-shirt black-trousers black-loafers black-watch" caption="The week, day by day." />
 
 What the week shows:
 
-- The Grey trousers are worn three times (Monday, Tuesday, Thursday). That is a laundry question: see [what sets your number](./how-many-pieces.md#what-sets-your-number).
-- The Beige chinos are worn three times too (Wednesday, Friday, Saturday).
-- The White sneakers are worn on four days. The tally said three of five; the week makes the dependency plainer.
+- The Grey trousers would be worn three times (Monday, Tuesday, Thursday). That is a laundry question: see [what sets your number](./how-many-pieces.md#what-sets-your-number).
+- The Beige chinos would be worn three times too (Wednesday, Friday, Saturday).
+- The White sneakers would be worn on four days. The tally said three of five; the week makes the dependency plainer.
 - Wednesday is not a saved outfit yet. If you like it, save it, and the capsule has six.
 - Thursday is the Burgundy shirt’s trial, with the first outfit from the test. Wear it once and note how it felt.
 

@@ -9,7 +9,7 @@ pageClass: research-study-page
 
 _Checked 5 December 2026 · 23 apps · 102 screens_
 
-Most wardrobe apps are built from the same ten kinds of screen: a first run, a profile of your colours or shape, a way to add a piece, the closet, a capsule, an outfit, a suggestion, a plan, a packing list and some stats. Comparing the apps screen by screen shows what is now standard and what is still rare, and where the [Canvas](../../canvas/index.md) differs from both.
+How do other wardrobe apps help you get dressed? Rather than comparing long lists of features, this study compares the screens where you actually do things: add clothes, select a capsule, make outfits or plan a trip. Ten recurring screen patterns make it easier to see how each app approaches the same job and where the [Canvas](../../canvas/index.md) takes a different approach.
 
 <nav class="research-index" aria-label="App research">
   <a href="#the-matrix"><strong>The matrix</strong><small>Every app against the ten patterns</small></a>

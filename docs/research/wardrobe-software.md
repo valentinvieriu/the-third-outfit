@@ -11,7 +11,7 @@ See the [app comparison](./apps/index.md) for screens of 23 apps side by side, a
 
 See also [Indie apps for capsule looks](./indie-capsule-apps.md) for projects built with AI coding tools and a closer look at their outfit selection rules.
 
-How can you tell whether a small selection of clothes will get you through your week? **Cladwell** is the closest comparison for teaching the method alongside an app. **ORBIT** tackles the same question about gaps. **PackFormulas** comes closest to the practical experience of opening a browser, trying an example and taking your data away.
+A wardrobe app can keep a record of clothes, help you combine them or plan what to wear. Those are different jobs. How can a tool help you choose a small set for your week without turning its count into a verdict? **Cladwell** is the closest comparison for teaching the method alongside an app. **ORBIT** tackles the same question about gaps. **PackFormulas** comes closest to the practical experience of opening a browser, trying an example and taking your data away.
 
 The most useful distinction is **what counts as evidence that a piece works**. A calculator can count possible combinations. A stylist can propose an outfit. You can save one you like. Only you can say whether you wore it and would wear it again.
 

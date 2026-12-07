@@ -9,7 +9,7 @@ pageClass: research-study-page
 
 _Checked 5 December 2026 · Part of [Wardrobe apps compared](./index.md)_
 
-One row per app, in pattern order: scroll sideways to see every screen we collected. Prices and positioning are as the maker's listing stated them on the date above, in our words.
+Explore one app at a time. Each row shows its collected screens in the order of the shared patterns; scroll sideways to see the rest. Prices and positioning are as the maker's listing stated them on the date above, in our words.
 
 ## Mobile apps
 

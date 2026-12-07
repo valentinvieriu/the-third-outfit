@@ -11,9 +11,9 @@ How do you tell whether a piece is worth keeping, apart from its colour? Check t
 
 ## Fit comes first
 
-A piece that does not fit stays on the hanger. A perfect colour does not change that, and neither does a good price. So judge fit before anything else, and judge it on your own body, not on the size on the label.
+Judge fit first, on your own body rather than by the size on the label. A good price or perfect colour will not make an uncomfortable piece easier to wear.
 
-The same idea holds for every garment: some parts of the fit cannot be changed afterwards, and a tailor can adjust the rest. Check the fixed parts first (shoulders, rise). Accept small faults in the parts that can be changed.
+The same idea holds for every garment: some parts are practical to alter and others may be difficult or expensive to change. Check the difficult parts first, especially shoulders and rise. Consider alterations for smaller problems, such as hems.
 
 ## Fit points
 
@@ -61,7 +61,7 @@ The Grey trousers carry a pressed crease and pleats, so a hem that is too long s
 
 ## Fabric
 
-Cloth has three parts that matter: the fibre (cotton, linen, wool, leather), the weave, and the weight. Fibre decides how it breathes. Weave decides how it looks and wears. Weight decides the season: heavier is warmer.
+Cloth has three parts that matter: the fibre (cotton, linen, wool, leather), the weave, and the weight. Fibre, weave and weight together influence how the cloth breathes, drapes and feels in different weather.
 
 | Cloth        | Piece                    | Feels like                                          | Wear it when                      |
 | ------------ | ------------------------ | --------------------------------------------------- | --------------------------------- |
@@ -89,9 +89,9 @@ The Evening outfit is black from collar to shoe. It works because the surfaces d
 
 Run these checks in a shop, in about two minutes. A brand name and a high price are not tests: neither tells you how the piece is made.
 
-1. **Read the label.** Look at the fibres. A “blend” can be mostly synthetic. Natural fibres usually breathe and age well.
-2. **Feel the weight.** Heavier, denser cloth holds its shape. A very light knit tends to pill, stretch and show through. Hold it up to the light.
-3. **Squeeze it for five seconds.** Good cloth springs back. Cloth that stays creased will look tired all day.
+1. **Read the label.** Look at the fibres. A “blend” can be mostly synthetic. Fibre content tells you something about care and comfort, but not whether the cloth is well made.
+2. **Feel the weight.** Check whether the weight and density suit the garment’s purpose. A lightweight fabric can be ideal in warm weather. Hold it up to the light.
+3. **Squeeze it for five seconds.** See how it creases. This tells you how it will look during wear; linen naturally creases, and that is not a defect.
 4. **Check the seams.** They should lie flat, with no loose threads. Inside, look for spare cloth at the seam: it lets a tailor adjust the piece later.
 5. **Check any pattern.** Stripes and checks should line up across seams.
 6. **Check buttons and zips.** Buttons should be solid and firmly sewn. A zip should run smoothly.

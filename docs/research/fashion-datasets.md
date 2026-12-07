@@ -7,13 +7,13 @@ description: Which public fashion datasets could help the Canvas, as test data, 
 
 _Checked 5 December 2026 · Companion to [Automated capsules and fashion compatibility](./fashion-compatibility.md)_
 
-A dataset can help The Third Outfit in three ways. It can give the Canvas a board big enough to test, it can show which categories real wardrobes need, and it can feed research on which pieces work together. These are different uses with different rules. Testing needs pictures we are allowed to load. A taxonomy only needs counts and labels. Research needs relations between pieces, and its terms decide what may be built on it.
+What can we learn from existing collections of clothing and outfits? For the Canvas, there are three uses: testing large boards, improving the categories used to describe clothes, and studying which pieces people combine. Each needs different data and permissions. Counts and labels can inform the categories without using the pictures; training or deploying a model raises additional questions about rights.
 
 ## Findings at a glance
 
-- **No public dataset records capsules.** The large collections hold outfits people assembled for a website, not wardrobes, the subsets chosen from them, or what was worn.
+- **No suitable public capsule dataset was found in this review.** The large collections hold outfits people assembled for a website, not wardrobes, the subsets chosen from them, or what was worn.
 - **Polyvore Outfits is the best map of how pieces combine.** Its 68,306 outfits fit the Canvas's roles well enough to test with: 85% of the hard test split maps cleanly.
-- **Only one picture set is free to use for anything.** Alexey Grigorev's clothing dataset (5,403 photos people took of their own clothes) is CC0. Everything else is research-only, unclear, or made of retailer photos.
+- **One reviewed picture set uses CC0.** Alexey Grigorev's clothing dataset (5,403 photos people took of their own clothes) is CC0. Everything else is research-only, unclear, or made of retailer photos.
 - **Our taxonomy has a few real gaps.** Jumpsuits, swimwear, handbags and gloves appear thousands of times in Polyvore and have no place on the Canvas. Jewellery, one entry for us, is the second-largest group there.
 - **Fixtures stay synthetic.** Any board built from these datasets is for local testing only: it lives in `.the-third-outfit/`, which git ignores, and never in a test, a figure or a published page.
 

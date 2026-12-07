@@ -1,23 +1,23 @@
 ---
 title: Colour and Palette
-description: How to choose a few colours that all go together, test them with a top-by-bottom grid, and adapt the method if navy and black are not your colours.
+description: How to explore colours you enjoy, test them with a top-by-bottom grid, and adapt the method if navy and black are not your colours.
 ---
 
 _Strategy · 2 of 6_
 
 # Colour and Palette
 
-Which colours should a capsule use? Few, and mostly quiet ones. A short palette makes each piece go with most of the others, and a grid shows you whether it does.
+Choose colours you enjoy and that you can combine without much effort. A palette is a starting point, not a dress code. This page shows how to build one and test it against actual pieces.
 
 ## Why a palette
 
-Each new colour adds pieces that need a partner. Five colours that go together give many outfits. Fifteen that sometimes go together give a few, and guesswork each morning. Choose the palette before the pieces, then let it say no. Everything below is a rule of thumb: it helps most people most of the time, and it can fail.
+A short palette makes decisions easier because you can repeat colours and plan contrasts. You do not need a fixed number. Start with the colours you already wear and see which combinations you like.
 
 <CapsuleFigure kind="palette" caption="Most of the Everyday capsule sits in the two neutral groups; the accent is a single piece." />
 
 ## Neutrals
 
-A neutral is a colour that goes with almost anything because it is quiet. Black, white, grey, navy, and beige are the usual ones. Brown, olive, and cream are others. Neutrals go together because none of them competes for attention.
+A neutral is a colour that goes with almost anything because it is quiet. Black, white, grey, navy, and beige are the usual ones. Brown, olive, and cream are others. Neutrals are often easier to combine because they do not compete much for attention.
 
 Split them by lightness.
 
@@ -32,12 +32,12 @@ Navy with black divides opinion. Some people avoid it because the two darks are 
 
 ## Accents
 
-An accent is a colour used to be noticed. Keep it to one or two colours, on a few pieces. With more, nothing stands out.
+An accent is a colour used to be noticed. One or two accents are an easy starting point. If you love more colour, try a broader palette and test the outfits.
 
-An accent is still a piece, so it must pass the same tests as any other, starting with the [three-outfit test](./outfits.md#the-three-outfit-test).
+An accent deserves the same questions as any other piece, starting with the [three-outfit test](./outfits.md#the-three-outfit-test).
 
 ::: info In the Everyday capsule
-The Burgundy shirt is the one accent. On paper it passes: it makes an outfit with the Grey trousers and Black loafers, with the Black trousers and Black loafers, and with the Beige chinos and White sneakers. But it is brushed cotton, tagged Fall and Winter, and in none of the five outfits. The open question is whether you would wear it this spring.
+The Burgundy shirt is the one accent. On paper it offers three ideas: it makes an outfit with the Grey trousers and Black loafers, with the Black trousers and Black loafers, and with the Beige chinos and White sneakers. But it is brushed cotton, tagged Fall and Winter, and in none of the five outfits. The open question is whether you would wear it this spring.
 :::
 
 More on this piece: [the accent piece](./versatility.md#the-accent-piece).
@@ -46,16 +46,16 @@ More on this piece: [the accent piece](./versatility.md#the-accent-piece).
 
 This is the practical test. Draw a grid with your tops across the top and your bottoms down the side. For each cell, ask whether you would wear the pair, and mark it yes, maybe, or no.
 
-<CapsuleFigure kind="matrix" caption="Six tops by three bottoms: 18 pairs, five of them named outfits." />
+<CapsuleFigure kind="matrix" caption="Six tops by three bottoms: 18 pairs. Five appear in named outfits; the empty cells are not verdicts." />
 
 Walk through a few cells.
 
 - **Navy oxford shirt with Grey trousers.** Yes. It is the Office day outfit.
 - **White shirt with Black trousers.** Yes. Light over dark gives the strongest contrast in the grid.
 - **Black shirt with Beige chinos.** Yes. Dark over light, though no outfit uses it yet.
-- **Navy oxford shirt with Black trousers.** Debatable. Both are dark and close in tone. If you like the pairing it is a yes. If not, leave the cell empty and do not wear it.
+- **Navy oxford shirt with Black trousers.** Debatable. Both are dark and close in tone. If you like the pairing it is a yes. If not, mark it no; you do not need every pair to work.
 
-A “no” is useful. A piece whose row or column is mostly “no” is working against the palette, so question that piece.
+A “no” is useful. A piece whose row or column is mostly “no” might be harder to combine, or it might have a very specific job you value.
 
 ## Colours in one outfit
 
@@ -77,7 +77,7 @@ Shoes, belts, bags, and watch straps are colours too. Keep the leathers close to
 
 The Everyday capsule keeps it simple: black loafers, a black watch strap, white leather sneakers, and a steel watch case that goes with everything.
 
-The wishlist raises a question. The Brown loafers would suit the Navy oxford shirt, the White shirt, and the Beige camp-collar shirt. They would not suit the Black trousers, and the watch strap is black. Brown shoes ask for a second look at every leather in the capsule. See [the knock-on purchase](./buying.md#the-knock-on-purchase).
+The wishlist raises a question. The Brown loafers would suit the Navy oxford shirt, the White shirt, and the Beige camp-collar shirt. You may or may not like them with the Black trousers, and the watch strap is black. Brown shoes ask for a second look at every leather in the capsule. See [the knock-on purchase](./buying.md#the-knock-on-purchase).
 
 ## If these are not your colours
 
@@ -85,8 +85,8 @@ You may never wear navy or black. The method does not need them.
 
 1. **Look at what you wear most.** Those colours are your neutrals, whatever they are.
 2. **Choose darks and lights.** Two or three darks (olive, brown, charcoal, denim blue) and one or two lights (cream, stone, white).
-3. **Choose at most one accent**, one you already like.
-4. **Run the grid.** If most cells are a yes, the palette holds.
+3. **Try accents** you already like, if you want them.
+4. **Run the grid.** Look for enough pairs you would enjoy wearing; there is no required percentage.
 5. **Check the leathers.** Pick shoes and a belt that sit close together.
 
 Someone who wears brown and cream gets a different grid, and the same method. To find which colours suit your face, see [Colours That Suit You](./your-colours.md).

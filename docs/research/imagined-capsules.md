@@ -7,7 +7,7 @@ description: Research on designing a capsule from a brief when no clothes are gi
 
 _Checked 5 December 2026; human methods and the experiment's design added 6 December · Exploratory research · Companion to [Automated capsules and fashion compatibility](./fashion-compatibility.md), [Fashion datasets](./fashion-datasets.md) and [Drawn pieces and learned taste](./drawn-pieces-and-taste.md)_
 
-The compatibility page asks how to **select** a capsule from clothes that exist. This page asks the question that comes before it: can a capsule be **designed** when no clothes are given, only a brief?
+Most wardrobe tools start with a list of clothes. But what if you start with a description of your week, the weather and your style, without any pieces to choose from? This review explores how people and software could design a capsule from that brief. It is research, not something the Canvas currently does.
 
 ## Findings at a glance
 
@@ -16,7 +16,7 @@ The compatibility page asks how to **select** a capsule from clothes that exist.
 - **Products that imagine a capsule end in a shopping link.** The two consumer tools found both build a capsule from a quiz, and both earn from Amazon links.
 - **Human methods exist, and they start in different places.** A painting, a template of four groups, one piece at a time, a hero piece, the person's week. Nearly all of them grow a wardrobe in small groups and stop to look at the outfits.
 - **We have imagined one capsule already.** The Everyday capsule was invented from a brief, and its 16 images were generated.
-- **The check that matters is the site's own.** Asking every piece to make three outfits turns a list of outfits into a capsule, and it sets how many outfits a design needs.
+- **A useful experiment is to ask for three outfits per core piece.** That makes the generator reuse pieces instead of designing separate looks. It is an experimental constraint, not a universal rule for wardrobes.
 - **Nothing can say an imagined capsule works.** Code can check structure. Fit, cloth and whether it gets worn stay with the person.
 - **A first experiment needs no trained model.** A language model, plain code and one generated sheet of images are enough to learn whether the idea is worth more.
 
@@ -139,9 +139,9 @@ The Everyday capsule shows what that gives, and where it stops.
 
 Five outfits fill 18 places with 12 different pieces. Seven pieces are in one outfit only. Designed outfit by outfit, a wardrobe is a row of separate looks. It becomes a capsule when the pieces are made to share.
 
-The [three-outfit test](../learn/outfits.md#the-three-outfit-test) is that pressure, and for a design it is plain arithmetic:
+For this experiment, turn the guide’s [three-outfit question](../learn/outfits.md#the-three-outfit-test) into an explicit constraint for the core roles (tops, bottoms and shoes). That gives a mathematical lower bound:
 
-- **An outfit holds one top.** The Everyday capsule has six tops, so giving each top three outfits takes 6 × 3 = 18 outfits. Its three bottoms and three pairs of shoes need nine each, and the 18 cover those.
+- **An outfit holds one top.** The Everyday capsule has six tops, so giving each top three outfits takes 6 × 3 = 18 outfits. Its three bottoms and three pairs of shoes need nine appearances each; 18 outfits allow this but do not guarantee it.
 - **The floor is three times the largest group.** Whichever one-piece role has the most pieces sets the number. Counting places alone (14 pieces × 3 = 42 places, or 11 outfits of four) gives a floor that is too low.
 - **Count combinations, not outfits.** A [combination](../learn/how-many-pieces.md#the-arithmetic) is one top, one bottom and one pair of shoes. Two outfits that differ only by the watch or the jacket are the same combination. Without this rule, swapping an accessory raises every count.
 - **That is a third of what is possible.** With the Brown loafers the capsule has 6 × 3 × 3 = 54 combinations on paper. A design that passes names at least 18 of them.
@@ -151,7 +151,7 @@ So a design that passes the test is not "five outfits and their pieces". It is a
 
 Counting is the easy half. On paper every top already has nine combinations, so a design passes by listing the grid. The test only means something when someone says which combinations are worth wearing and which are ruled out, as the wearer with the spreadsheet did with [1, 0 and blank](./indie-capsule-apps.md#what-wearers-actually-tried). A model that approves all 54 has said nothing. A design should therefore name the pairs it rules out, each with a reason, as well as the outfits it keeps.
 
-In a design the test is a constraint to meet. On the Canvas it stays a question for the person, never a score.
+For this proposed experiment, the test is a constraint to investigate. In a real wardrobe it remains a question rather than a score, with exceptions for pieces that meet a specific need.
 
 ## 7. Who would do what
 
