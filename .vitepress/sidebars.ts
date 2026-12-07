@@ -54,6 +54,10 @@ export const research: Sidebar = [
       { text: "Inspiration", link: "/research/inspiration" },
       { text: "Sources", link: "/research/sources" },
       {
+        text: "Interchangeable Wardrobes",
+        link: "/research/interchangeable-wardrobes",
+      },
+      {
         text: "Automated Capsules and Fashion Compatibility",
         link: "/research/fashion-compatibility",
       },
